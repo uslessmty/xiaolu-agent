@@ -1,0 +1,6 @@
+packages:
+  - 'packages/*'
+  - 'testing/*'
+
+allowBuilds:
+  esbuild: true
