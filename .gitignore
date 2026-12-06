@@ -4,6 +4,8 @@ docs/retro/
 
 spikes/
 
+spec/
+
 .DS_Store
 Thumbs.db
 Desktop.ini
