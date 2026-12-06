@@ -1,0 +1,27 @@
+{
+  "name": "@xiaolu-agent/cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "xiaolu-agent": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@xiaolu-agent/core": "workspace:*",
+    "@xiaolu-agent/models": "workspace:*",
+    "@xiaolu-agent/tools": "workspace:*"
+  }
+}
