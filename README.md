@@ -1,6 +1,6 @@
 # xiaolu-agent
 
-通用 coding-agent harness SDK：TypeScript 写的"模型外圈"——工具循环、上下文管理、权限与沙箱、可复现会话、子 agent 与团队。第一个消费者是自带的 CLI；任何 Node 宿主可 import 核心库、注入自己的工具与策略。
+通用 agent harness SDK：TypeScript 写的"模型外圈"——工具循环、上下文管理、权限与沙箱、可复现会话、子 agent 与团队。核心库不含场景假设，宿主注入自己的工具与策略即可落地到不同场景；coding 是第一个内置场景（自带的文件 / shell 工具与 CLI）。
 
 > 状态：早期开发中，尚未发布到 npm，包均为 private。
 

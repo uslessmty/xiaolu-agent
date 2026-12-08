@@ -4,7 +4,7 @@
 
 ## 1. 定位与包结构
 
-xiaolu-agent 是通用 coding-agent harness SDK：TypeScript 写的"模型外圈"——工具循环、上下文管理、权限与沙箱、可复现会话、子 agent 与团队。第一个消费者是自带的 CLI；任何 Node 宿主可 import 核心库并注入自己的工具与策略。
+xiaolu-agent 是通用 agent harness SDK：TypeScript 写的"模型外圈"——工具循环、上下文管理、权限与沙箱、可复现会话、子 agent 与团队。核心库不含场景假设：宿主注入自己的工具与策略即可落地到不同场景；coding 是第一个内置场景（`tools` 包的文件 / shell 工具与自带的 CLI）。一个场景 = 一段装配代码（`createHarness({...})`）+ 一份数据配置；配置只填数据，不决定结构。
 
 | 包                           | 职责                                                                         | 依赖方向                        |
 | ---------------------------- | ---------------------------------------------------------------------------- | ------------------------------- |
@@ -26,7 +26,7 @@ xiaolu-agent 是通用 coding-agent harness SDK：TypeScript 写的"模型外圈
 4. **权限只收紧**：子 agent 定义只能减少权限；`ask` 不能被降为 `allow`；`system` 级永远 ask；项目级规则不能放松用户级的 `deny`。
 5. **后台不打断**：只有前台链（lead + 同步子 agent）可弹审批；后台 agent 遇 ask 即 deny 并回报。
 6. **三平台一等公民**：任何涉及路径、进程、终端、凭证的改动必须同时考虑 Windows / macOS / Linux。
-7. **核心零运行时依赖**：`core` 只依赖 Node 内置；配置文件的 JSONC 解析与 JSON Schema 校验在 `cli` 层完成；MCP / OTel 等重依赖只在可选包。
+7. **核心零依赖、零场景假设**：`core` 只依赖 Node 内置，且不含任何"这个 agent 是干嘛的"的假设——路径、进程、cwd、AGENTS.md 等一律属于 `tools`、CLI 或宿主；配置文件的 JSONC 解析与 JSON Schema 校验在 `cli` 层完成；MCP / OTel 等重依赖只在可选包。
 8. **合规**：不搬运任何职务作品的代码、提示词、文档；参考项目只借思路，代码全部自写。
 9. **开源协议 MIT**。
 
