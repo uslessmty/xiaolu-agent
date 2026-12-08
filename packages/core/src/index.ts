@@ -1,6 +1,7 @@
 export * from './config/merge.js';
 export * from './config/types.js';
 export * from './errors/index.js';
+export * from './media/store.js';
 export * from './model/capabilities.js';
 export * from './model/gateway.js';
 export * from './model/message.js';

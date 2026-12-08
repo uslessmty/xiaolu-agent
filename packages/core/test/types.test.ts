@@ -3,11 +3,14 @@ import { expectTypeOf, test } from 'vitest';
 import type {
   ErrorKind,
   FinishReason,
+  MediaSource,
+  MediaStore,
   Message,
   ModelCapabilities,
   ModelProfile,
   Part,
   StreamEvent,
+  VideoInputLimits,
   WithProviderMeta,
 } from '../src/index.js';
 
@@ -34,12 +37,39 @@ test('Message 与 Part 的形状', () => {
   expectTypeOf<Extract<Part, { type: 'text' }>['cache']>().toEqualTypeOf<boolean | undefined>();
 });
 
+test('媒体部件的四种类型与三种来源', () => {
+  type MediaPart = Extract<Part, { type: 'image' | 'video' | 'audio' | 'file' }>;
+
+  expectTypeOf<MediaPart['type']>().toEqualTypeOf<'image' | 'video' | 'audio' | 'file'>();
+  expectTypeOf<MediaPart['mime']>().toEqualTypeOf<string>();
+  expectTypeOf<MediaPart['source']>().toEqualTypeOf<MediaSource>();
+  expectTypeOf<MediaSource>().toEqualTypeOf<
+    { readonly url: string } | { readonly data: string } | { readonly ref: string }
+  >();
+});
+
+test('媒体库接口：存入字节得到句柄，按句柄取回字节', () => {
+  expectTypeOf<Parameters<MediaStore['put']>[0]>().toEqualTypeOf<Uint8Array>();
+  expectTypeOf<Awaited<ReturnType<MediaStore['put']>>>().toEqualTypeOf<{
+    readonly ref: string;
+  }>();
+  expectTypeOf<Parameters<MediaStore['get']>[0]>().toEqualTypeOf<string>();
+  expectTypeOf<Awaited<ReturnType<MediaStore['get']>>>().toEqualTypeOf<Uint8Array>();
+});
+
 test('ModelProfile 是能力位加 id', () => {
   expectTypeOf<ModelProfile>().toExtend<ModelCapabilities & { readonly id: string }>();
   expectTypeOf<ModelCapabilities & { readonly id: string }>().toExtend<ModelProfile>();
   expectTypeOf<ModelCapabilities['reasoning']>().toEqualTypeOf<
     'none' | 'onoff' | 'effort' | 'budget'
   >();
+  expectTypeOf<ModelCapabilities['supportsImageInput']>().toEqualTypeOf<boolean>();
+  expectTypeOf<ModelCapabilities['supportsVideoInput']>().toEqualTypeOf<boolean>();
+  expectTypeOf<ModelCapabilities['supportsAudioInput']>().toEqualTypeOf<boolean>();
+  expectTypeOf<ModelCapabilities['videoInputLimits']>().toEqualTypeOf<
+    VideoInputLimits | undefined
+  >();
+  expectTypeOf<VideoInputLimits['maxInlineBytes']>().toEqualTypeOf<number | undefined>();
 });
 
 test('ErrorKind 覆盖九个类别', () => {
