@@ -3,7 +3,12 @@ import { ConfigError, InvalidRequestError } from '@xiaolu-agent/core';
 import { describe, expect, it } from 'vitest';
 
 import { buildChatCompletionsRequest } from '../src/chat-completions/request.js';
-import { memoryMediaStore, OPENAI_LIKE_COMPAT, profileOf, ZHIPU_LIKE_COMPAT } from './profiles.js';
+import {
+  memoryMediaStore,
+  OPENAI_LIKE_COMPAT,
+  profileOf,
+  THINKING_TYPE_COMPAT,
+} from './profiles.js';
 
 const LINE_FEED = String.fromCharCode(10);
 const PNG_BASE64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAAB';
@@ -350,7 +355,7 @@ describe('buildChatCompletionsRequest：思考控制策略', () => {
     for (const reasoningRequest of [
       'none',
       'openai-effort',
-      'zhipu-thinking',
+      'thinking-type',
       'qwen-enable-thinking',
     ] as const) {
       const body = await build(
@@ -389,22 +394,28 @@ describe('buildChatCompletionsRequest：思考控制策略', () => {
     );
   });
 
-  it('zhipu-thinking：开关模型发 thinking.type；effort 模型必须同发 thinking.type=enabled 与 reasoning_effort', async () => {
+  it('thinking-type：开关模型发 thinking.type；effort 模型必须同发 thinking.type=enabled 与 reasoning_effort', async () => {
     const onoffProfile = { reasoning: 'onoff' as const };
     const effortProfile = { reasoning: 'effort' as const };
 
-    await expect(ask({ enabled: true }, onoffProfile, ZHIPU_LIKE_COMPAT)).resolves.toMatchObject({
-      thinking: { type: 'enabled' },
-    });
-    await expect(ask({ enabled: false }, onoffProfile, ZHIPU_LIKE_COMPAT)).resolves.toMatchObject({
+    await expect(ask({ enabled: true }, onoffProfile, THINKING_TYPE_COMPAT)).resolves.toMatchObject(
+      {
+        thinking: { type: 'enabled' },
+      },
+    );
+    await expect(
+      ask({ enabled: false }, onoffProfile, THINKING_TYPE_COMPAT),
+    ).resolves.toMatchObject({
       thinking: { type: 'disabled' },
     });
-    await expect(ask({ effort: 'high' }, effortProfile, ZHIPU_LIKE_COMPAT)).resolves.toMatchObject({
+    await expect(
+      ask({ effort: 'high' }, effortProfile, THINKING_TYPE_COMPAT),
+    ).resolves.toMatchObject({
       thinking: { type: 'enabled' },
       reasoning_effort: 'high',
     });
     await expect(
-      ask({ budgetTokens: 1024 }, effortProfile, ZHIPU_LIKE_COMPAT),
+      ask({ budgetTokens: 1024 }, effortProfile, THINKING_TYPE_COMPAT),
     ).rejects.toBeInstanceOf(ConfigError);
   });
 

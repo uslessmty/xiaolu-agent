@@ -3,7 +3,7 @@ import { AuthError, mergeCompat, ProviderError, RateLimitError } from '@xiaolu-a
 import { describe, expect, it } from 'vitest';
 
 import { parseChatCompletionsStream } from '../src/chat-completions/stream.js';
-import { OPENAI_LIKE_COMPAT, profileOf, ZHIPU_LIKE_COMPAT } from './profiles.js';
+import { OPENAI_LIKE_COMPAT, profileOf, THINKING_TYPE_COMPAT } from './profiles.js';
 import { bytesOf, LINE_FEED, streamOfByteSlices } from './support.js';
 
 function sseText(...frames: readonly string[]): string {
@@ -31,7 +31,7 @@ function usageChunk(usage: object, choices: readonly unknown[] = []): string {
   });
 }
 
-async function eventsOf(text: string, compat = ZHIPU_LIKE_COMPAT): Promise<StreamEvent[]> {
+async function eventsOf(text: string, compat = THINKING_TYPE_COMPAT): Promise<StreamEvent[]> {
   const merged = mergeCompat(profileOf(), { kind: 'openai-compatible', compat });
   const events: StreamEvent[] = [];
   for await (const event of parseChatCompletionsStream(streamOfByteSlices(bytesOf(text)), merged)) {

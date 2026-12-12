@@ -3,7 +3,7 @@ import type { ModelProfile } from './capabilities.js';
 
 /** 兼容线路上"怎么发思考控制"的具名策略；出现新形状时在这里加值，并补上适配器里对应的分支。 */
 export type ReasoningRequestStrategy =
-  'none' | 'openai-effort' | 'zhipu-thinking' | 'qwen-enable-thinking';
+  'none' | 'openai-effort' | 'thinking-type' | 'qwen-enable-thinking';
 
 /** 鉴权头的样式。 */
 export type AuthStyle = 'bearer' | 'x-api-key' | 'api-key' | 'none';

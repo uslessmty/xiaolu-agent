@@ -148,7 +148,7 @@ function reasoningFields(
     case 'openai-effort':
       if (effort === undefined) return reject('这条线路只认按级别控制（--effort）');
       return { reasoning_effort: effort };
-    case 'zhipu-thinking':
+    case 'thinking-type':
       if (effort !== undefined) {
         return { thinking: { type: 'enabled' }, reasoning_effort: effort };
       }

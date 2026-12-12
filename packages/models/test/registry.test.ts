@@ -21,7 +21,7 @@ const VIDEO_LIMITS_UNKNOWN: ReadonlySet<string> = new Set([
 const MODES_EXPRESSIBLE_BY_STRATEGY: Readonly<Record<string, readonly ReasoningMode[]>> = {
   none: ['none', 'onoff', 'effort', 'budget'],
   'openai-effort': ['effort'],
-  'zhipu-thinking': ['effort', 'onoff'],
+  'thinking-type': ['effort', 'onoff'],
   'qwen-enable-thinking': ['onoff'],
 };
 
@@ -255,7 +255,7 @@ describe('内置注册表：模型', () => {
       ),
     ).toEqual({
       ...DEFAULT_COMPAT,
-      reasoningRequest: 'zhipu-thinking',
+      reasoningRequest: 'thinking-type',
       reasoningField: 'reasoning_content',
       dropTemperatureForReasoning: true,
     });

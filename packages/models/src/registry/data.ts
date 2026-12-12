@@ -7,14 +7,14 @@ import type { CompatOptions, ConfigLayer, ModelProfile } from '@xiaolu-agent/cor
  * 实测范围：智谱 coding plan 的请求与流形状经真机验证；其余厂商均为文档来源、未经真机验证。
  */
 
-const ZHIPU_THINKING: CompatOptions = {
-  reasoningRequest: 'zhipu-thinking',
+const THINKING_TYPE_STRATEGY: CompatOptions = {
+  reasoningRequest: 'thinking-type',
   reasoningField: 'reasoning_content',
 };
 
 /** deepseek 与智谱的思考控制形状相同（thinking.type 开关 + 顶层 reasoning_effort）；思考模式下采样参数不生效。 */
 const DEEPSEEK_THINKING: CompatOptions = {
-  ...ZHIPU_THINKING,
+  ...THINKING_TYPE_STRATEGY,
   dropTemperatureForReasoning: true,
 };
 
@@ -72,7 +72,7 @@ export const builtinConfig: ConfigLayer = {
         name: '智谱 Coding Plan（国内）',
         baseUrl: 'https://open.bigmodel.cn/api/coding/paas/v4',
         apiKeyEnv: 'ZHIPU_API_KEY',
-        compat: ZHIPU_THINKING,
+        compat: THINKING_TYPE_STRATEGY,
         models: ZHIPU_CODING_PLAN_MODELS,
       },
       'zai-coding-plan': {
@@ -80,7 +80,7 @@ export const builtinConfig: ConfigLayer = {
         name: 'Z.AI Coding Plan（国际）',
         baseUrl: 'https://api.z.ai/api/coding/paas/v4',
         apiKeyEnv: 'ZHIPU_API_KEY',
-        compat: ZHIPU_THINKING,
+        compat: THINKING_TYPE_STRATEGY,
         models: ZHIPU_CODING_PLAN_MODELS,
       },
       zhipuai: {
@@ -88,7 +88,7 @@ export const builtinConfig: ConfigLayer = {
         name: '智谱开放平台',
         baseUrl: 'https://open.bigmodel.cn/api/paas/v4',
         apiKeyEnv: 'ZHIPU_API_KEY',
-        compat: ZHIPU_THINKING,
+        compat: THINKING_TYPE_STRATEGY,
         models: [
           {
             id: 'glm-4.7',
@@ -114,7 +114,7 @@ export const builtinConfig: ConfigLayer = {
         name: 'Z.AI 开放平台',
         baseUrl: 'https://api.z.ai/api/paas/v4',
         apiKeyEnv: 'ZHIPU_API_KEY',
-        compat: ZHIPU_THINKING,
+        compat: THINKING_TYPE_STRATEGY,
         models: [
           {
             id: 'glm-4.7',

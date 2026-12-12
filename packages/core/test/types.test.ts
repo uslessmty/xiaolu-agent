@@ -201,7 +201,7 @@ test('mergeCompat：厂商级与模型级浅合并，显式 undefined 视为未�
     kind: 'openai-compatible',
     compat: {
       auth: 'api-key',
-      reasoningRequest: 'zhipu-thinking',
+      reasoningRequest: 'thinking-type',
       reasoningField: 'reasoning_content',
       maxTokensField: 'max_completion_tokens',
     },
@@ -211,7 +211,7 @@ test('mergeCompat：厂商级与模型级浅合并，显式 undefined 视为未�
   expect(mergeCompat(minimalProfile, provider)).toEqual({
     ...DEFAULT_COMPAT,
     auth: 'api-key',
-    reasoningRequest: 'zhipu-thinking',
+    reasoningRequest: 'thinking-type',
     reasoningField: 'reasoning_content',
     maxTokensField: 'max_completion_tokens',
   });
@@ -226,7 +226,7 @@ test('mergeCompat：厂商级与模型级浅合并，显式 undefined 视为未�
   expect(merged).toEqual({
     ...DEFAULT_COMPAT,
     auth: 'none',
-    reasoningRequest: 'zhipu-thinking',
+    reasoningRequest: 'thinking-type',
     reasoningField: 'reasoning_content',
     maxTokensField: 'max_completion_tokens',
     sendStreamOptions: false,

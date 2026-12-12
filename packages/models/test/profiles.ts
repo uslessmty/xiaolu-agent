@@ -30,9 +30,9 @@ export const OPENAI_LIKE_COMPAT: CompatOptions = {
   dropTemperatureForReasoning: true,
 };
 
-/** 只认思考开关的 quirk，思考内容在 delta.reasoning_content。 */
-export const ZHIPU_LIKE_COMPAT: CompatOptions = {
-  reasoningRequest: 'zhipu-thinking',
+/** thinking.type 开关 + 顶层 reasoning_effort 的 quirk（智谱、DeepSeek），思考内容在 delta.reasoning_content。 */
+export const THINKING_TYPE_COMPAT: CompatOptions = {
+  reasoningRequest: 'thinking-type',
   reasoningField: 'reasoning_content',
 };
 
