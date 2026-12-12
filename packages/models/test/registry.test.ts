@@ -9,8 +9,14 @@ import { builtinConfig } from '../src/registry/data.js';
 
 /** 视频上限没在厂商文档里核对过的模型：这些模型的 videoInputLimits 允许缺省。 */
 const VIDEO_LIMITS_UNKNOWN: ReadonlySet<string> = new Set([
+  'glm-4.5v',
+  'glm-4.6v',
+  'glm-4.6v-flash',
   'glm-5.3-flash',
+  'glm-5.3-flashx',
+  'glm-5.3-flashx-legal',
   'glm-5.4',
+  'glm-5v-turbo',
   'qwen3.8-omni-flash',
   'qwen3.5-omni-plus',
   'kimi-k3',
@@ -197,6 +203,27 @@ describe('内置注册表：模型', () => {
         .filter(model => model.supportsAudioInput)
         .map(model => model.id),
     ).toEqual(['qwen3.8-omni-flash', 'qwen3.5-omni-plus']);
+  });
+
+  it('智谱与 Z.AI 开放平台收录在售的全线对话模型，两家模型 id 一致、单价各自取值', () => {
+    const domestic = modelsOf('zhipuai');
+    const international = modelsOf('zai');
+
+    expect(domestic.length).toBeGreaterThanOrEqual(15);
+    expect(international.length).toBeGreaterThanOrEqual(domestic.length);
+    for (const model of domestic) {
+      expect(
+        international.map(candidate => candidate.id),
+        model.id,
+      ).toContain(model.id);
+    }
+    expect(domestic.map(model => model.id)).toEqual(
+      expect.arrayContaining(['glm-4.7', 'glm-5.4', 'glm-5.3']),
+    );
+    const domesticGlm47 = domestic.find(model => model.id === 'glm-4.7');
+    const internationalGlm47 = international.find(model => model.id === 'glm-4.7');
+    expect(domesticGlm47?.cost).toEqual({ input: 0.44819, output: 2.09153, cacheRead: 0.08964 });
+    expect(internationalGlm47?.cost).toEqual({ input: 0.6, output: 2.2, cacheRead: 0.11 });
   });
 
   it('智谱 coding plan（国内与国际）的模型 id 恰为三个套餐模型', () => {
