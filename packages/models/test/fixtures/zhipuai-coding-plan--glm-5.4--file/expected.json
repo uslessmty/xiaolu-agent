@@ -1,0 +1,1262 @@
+{
+  "recorded": {
+    "provider": "zhipuai-coding-plan",
+    "model": "glm-5.4",
+    "at": "2026-12-12",
+    "source": "recorded",
+    "reviewed": true
+  },
+  "profile": {
+    "id": "glm-5.4",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "effort",
+    "structuredOutput": "json_schema",
+    "promptCaching": "automatic",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "systemPrompt": "system",
+    "toolResult": "role",
+    "supportsImageInput": true,
+    "supportsVideoInput": true,
+    "supportsAudioInput": false,
+    "supportsFileInput": true,
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0
+    }
+  },
+  "compat": {
+    "reasoningRequest": "thinking-type",
+    "reasoningField": "reasoning_content"
+  },
+  "input": {
+    "messages": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "type": "file",
+            "mime": "application/pdf",
+            "source": {
+              "data": "JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUiA0IDAgUl0gL0NvdW50IDIgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCAzMDAgMjAwXSAvQ29udGVudHMgNSAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNyAwIFIgPj4gPj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCAzMDAgMjAwXSAvQ29udGVudHMgNiAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNyAwIFIgPj4gPj4gPj4KZW5kb2JqCjUgMCBvYmoKPDwgL0xlbmd0aCA2OSA+PgpzdHJlYW0KQlQgL0YxIDIwIFRmIDMwIDEwMCBUZCAoUGFnZSBvbmUgc2F5czogeGlhb2x1IGFnZW50IHJlY29yZGluZy4pIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNiAwIG9iago8PCAvTGVuZ3RoIDY3ID4+CnN0cmVhbQpCVCAvRjEgMjAgVGYgMzAgMTAwIFRkIChQYWdlIHR3byBzYXlzOiBQREYgZmlsZSBpbnB1dCB3b3Jrcy4pIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNyAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9IZWx2ZXRpY2EgPj4KZW5kb2JqCnhyZWYKMCA4CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU4IDAwMDAwIG4gCjAwMDAwMDAxMjEgMDAwMDAgbiAKMDAwMDAwMDI0NyAwMDAwMCBuIAowMDAwMDAwMzczIDAwMDAwIG4gCjAwMDAwMDA0OTIgMDAwMDAgbiAKMDAwMDAwMDYwOSAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDggL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjY3OQolJUVPRgo="
+            },
+            "name": "two-pages.pdf"
+          },
+          {
+            "type": "text",
+            "text": "这份 PDF 的两页各写了一句话，请分别原样说出。"
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用户"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "要求"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这份"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " PDF"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "两"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "各"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "了一"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "请"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "分别"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "样"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "说出"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "需要"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "根据"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提供的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文档"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "内容"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "分别"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "样"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "输出"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "两"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "1"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " parse"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " \""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " says"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " x"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "ia"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "olu"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " agent"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " recording"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "2"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " parse"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " \""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " two"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " says"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " PDF"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " file"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " input"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " works"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 图"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "像"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "被"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "裁"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "切"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "只能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "看到"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "部分"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " parse"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " result"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 给"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "出"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完整"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "需"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "样"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "说出"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "不要"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "添加"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任何"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "解释"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "按"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "两"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "分别"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "列出"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "保留"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "英文"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "和"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "标"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "点"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "：\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " says"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " x"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "ia"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "olu"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " agent"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " recording"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " two"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " says"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " PDF"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " file"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " input"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " works"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可以"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "标注"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "第"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "1"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "/"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "第"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "2"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "样"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "说出"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "直接"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "引用"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "不加"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "翻译"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "最好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "：\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "第"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "1"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " says"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " x"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "ia"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "olu"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " agent"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " recording"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "第"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "2"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "页"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Page"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " two"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " says"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " PDF"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " file"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " input"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " works"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "不算"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "改变"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "需要"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "分别"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "原"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "样"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "使用"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "两"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "行"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "即可"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "确保"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " \""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "xia"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "olu"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "\""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 小"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "\""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "PDF"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "\""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 大"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "点"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "保留"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "Page"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " one"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " says"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": ":"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " x"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "ia"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "olu"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " agent"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " recording"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": ".\n"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "Page"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " two"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " says"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": ":"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " PDF"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " file"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " input"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": " works"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "."
+    },
+    {
+      "type": "usage",
+      "usage": {
+        "inputTokens": 524,
+        "outputTokens": 236,
+        "cacheReadTokens": 0,
+        "reasoningTokens": 215
+      }
+    },
+    {
+      "type": "finish",
+      "reason": "stop"
+    }
+  ],
+  "assembled": {
+    "message": {
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "reasoning",
+          "text": "用户要求：这份 PDF 的两页各写了一句话，请分别原样说出。\n\n需要根据提供的文档内容，分别原样输出两页句子。Page 1 parse: \"Page one says: xiaolu agent recording.\" Page 2 parse: \"Page two says: PDF file input works.\" 图像被裁切，只能看到部分，但 parse result 给出完整。需原样说出，可能不要添加任何解释，按两页分别列出。保留英文原句和标点。回答：\n\nPage one says: xiaolu agent recording.\nPage two says: PDF file input works.\n\n可以标注第1页/第2页，但“原样说出”可能直接引用原句，不加翻译。最好：\n第1页：Page one says: xiaolu agent recording.\n第2页：Page two says: PDF file input works.\n这不算改变原句。需要分别原样，使用两行即可。确保 \"xiaolu\" 小写，\"PDF\" 大写，句点保留。"
+        },
+        {
+          "type": "text",
+          "text": "Page one says: xiaolu agent recording.\nPage two says: PDF file input works."
+        }
+      ]
+    },
+    "usage": {
+      "inputTokens": 524,
+      "outputTokens": 236,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 215
+    },
+    "finish": "stop"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "model": "glm-5.4",
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image_url",
+          "image_url": {
+            "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAy0lEQVR4nO3ZsRHDMAxDUU+i/YfyLknhxp0lCCSOIv65jvEuTSJdv+Jd6gG7GaDOAHUGqDNAnQHqwgH3GKGfTwbcY8w8xDfSAJPT6QwCAJhOZGwBNqdTGDiAuH7HAALo62EDAghajxmWAaHrAUMzQML6VUMnQNr6JUMbQPL6eYMBBhjQASBZP2no8Q0YYIAB9QHlf42eACj/j+wEQPlTiRMA5U/mQg3Akq6n03QDvKH3Dc27/OlPvqX8qtg9cX4GqDNAnQHqDFBngLo/O/CEzgz27qQAAAAASUVORK5CYII="
+          }
+        },
+        {
+          "type": "text",
+          "text": "这张图片里有什么？请用一句话回答，并说出它的颜色。"
+        }
+      ]
+    }
+  ],
+  "stream": true,
+  "stream_options": {
+    "include_usage": true
+  }
+}

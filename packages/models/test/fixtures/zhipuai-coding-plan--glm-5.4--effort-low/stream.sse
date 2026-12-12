@@ -1,0 +1,272 @@
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"让我"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"思考"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"如何"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"用"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"一句话"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"介绍"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"自己"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"首先"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"需要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"明确"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"自己的"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"定位"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" -"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":" "}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"作为一个"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"语言"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"模型"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"其次"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"突出"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"核心"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"功能"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"比如"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"能够"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"回答"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"问题"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"、"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"提供"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"信息"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"等"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"同时"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"也要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"体现"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"服务"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"性质"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"表现出"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"乐于"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"助"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"人的"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"态度"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"此外"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"还要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"提到"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"持续"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"学习和"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"进步"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"的特点"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"展现"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"积极"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"向上的"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"形象"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"最后"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"用"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"简洁"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"明了"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"的语言"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"表达"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"避免"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"过于"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"技术"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"化的"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"词汇"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"让"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"普通人"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"也"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"容易"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"理解"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"一句话"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"介绍"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"要在"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"简"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"短的"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"篇幅"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"内"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"涵盖"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"这些"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"要点"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"既要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"专业"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"又要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"亲和"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"既要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"真实"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"又要"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"积极"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","reasoning_content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"我是"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"由"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"Z"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":".ai"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"训练"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"的"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"GL"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"M"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"大"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"语言"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"模型"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"致力于"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"通过"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"自然"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"语言"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"对话"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"方式"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"为"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"用户提供"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"信息和"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"帮助"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"，"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"解答"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"各类"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"问题"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"并"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"持续"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"学习"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"进步"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"delta":{"role":"assistant","content":"。"}}]}
+
+data: {"id":"20261213021201150a103d1122407b","created":1797099122,"object":"chat.completion.chunk","model":"glm-5.4","choices":[{"index":0,"finish_reason":"stop","delta":{"role":"assistant","content":""}}],"usage":{"prompt_tokens":16,"completion_tokens":136,"total_tokens":152,"prompt_tokens_details":{"cached_tokens":0},"completion_tokens_details":{"reasoning_tokens":103}}}
+
+data: [DONE]
+

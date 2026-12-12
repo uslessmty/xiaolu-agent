@@ -1,0 +1,5114 @@
+{
+  "recorded": {
+    "provider": "zhipuai-coding-plan",
+    "model": "glm-5.4",
+    "at": "2026-12-12",
+    "source": "recorded",
+    "reviewed": true
+  },
+  "profile": {
+    "id": "glm-5.4",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "effort",
+    "structuredOutput": "json_schema",
+    "promptCaching": "automatic",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "systemPrompt": "system",
+    "toolResult": "role",
+    "supportsImageInput": true,
+    "supportsVideoInput": true,
+    "supportsAudioInput": false,
+    "supportsFileInput": true,
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0
+    }
+  },
+  "compat": {
+    "reasoningRequest": "thinking-type",
+    "reasoningField": "reasoning_content"
+  },
+  "input": {
+    "messages": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "type": "text",
+            "text": "用一句话介绍你自己"
+          }
+        ]
+      }
+    ],
+    "params": {
+      "reasoning": {
+        "effort": "high"
+      }
+    }
+  },
+  "events": [
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "1"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "拆"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "解"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用户"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "请求"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "核心"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "介绍"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你自己"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "约束"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "条件"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "严格"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的关键"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "约束"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "答案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "必须"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "*"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "恰好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "*"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是一"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "多"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "或"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "片段"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "都是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "不可"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "接受的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "目标"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 提"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "供"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "既"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "信息"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "丰富"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "又"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "引人"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "入"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "胜"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的自我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "介绍"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "同时"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "遵守"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "严格的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "规则"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "2"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "识别"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 具"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "来说"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 我的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "目的是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用户"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "各种"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例如"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "生成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文本"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "翻译"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "进行"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "头脑"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "风暴"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "发挥"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创意"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "等"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "3"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "构思"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "介绍"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的核心"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "要素"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "身份"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是谁"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "AI"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "助手"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创造"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "者"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 谁"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创造"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "了我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "建立"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可信"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "度和"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "背景"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "信息"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "功能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "/"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "目的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "做什么"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用户"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "处理"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "信息"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "生成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文本"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "进行"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创造"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "最重要的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "部分"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "因为它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "直接"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "告诉"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用户"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "为他们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提供"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "什么"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "价值"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "特性"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "/"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "风格"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可选"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "良好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "如何"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "运作"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "高效"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "智能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "多功能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可靠"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "富有"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创意"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "4"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "起草"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 第一"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "轮"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "初步"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "构思"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 太"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "过"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "基础"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "没有"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提供"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "价值"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 更"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "仍然"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有点"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "被动"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "AI"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可以帮助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很多"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "不错"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "功能性"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "够"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "强"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "漏"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "掉了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "具体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "身份"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "AI"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "助手"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可以帮助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "不错"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "结合"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "身份"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "和"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "功能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "旨在"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "各种"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 非"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "常"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "正式"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "信息"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "丰富"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "且"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "准确"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "旨在"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "听起来"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "专业"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "5"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提炼"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "与"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "优化"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 第二"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "轮"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "使其"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "吸引"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "人"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "动态"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 让"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "添加"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一些"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能力的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "具体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "使其"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "生动"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "各种"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有点"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "笼"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "统"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "什么样的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "撰写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "翻译"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 我们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "如何"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "将这些"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "融入"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "中"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "而不"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "显得"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "笨"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "拙"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "可以"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "撰写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "旨在"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "为你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提供"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 这"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有点"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "长"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "非常"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "全面"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 我们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能让"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "优雅"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "吗"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能否"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "将"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "分组"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "致力于"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "通过"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "生成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文本"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "和"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提供"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创意"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "来"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "致力于"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很强的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "动词"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提供"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创意"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很好的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "补充"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 让"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "尝试"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "将其"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "构建"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "为"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "个性化"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更具"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "对话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "性的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "形式"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "！"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很高兴"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "通过"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "撰写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "等方式"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "！”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很好的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "开场"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "白"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很高兴"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "..."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "增加"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "了一"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "丝"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "友"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "好的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "色彩"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "具体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "撰写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”）"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "等"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " ("
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "etc"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".)"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 表"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "明"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "还有"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "更多"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "功能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "非常"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有力的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "竞争"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "者"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "6"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "最终"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "选择"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "与"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "润"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "色"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 让"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我们"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "比较"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一下"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "顶尖"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "候选"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "者"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "：\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "       "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "1"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "旨在"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完成"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "各种"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "任务"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 正"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "确"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "但"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有点"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "枯燥"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "       "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "2"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "！"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很高兴"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "通过"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "撰写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "等方式"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " -"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 友"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "信息"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "丰富"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "具体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "并"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "遵循"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "规则"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "感觉"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "最"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "完整"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "和"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "吸引"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "人"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "使用了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "逗"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "号"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "来"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "连接"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "从"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这在"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "中文"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "结构"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "中"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是可以"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "接受的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "清楚地"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "说明了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "身份"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创造"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "者和"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "功能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "并"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "附"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "具体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "设定"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "积极"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "且"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "乐于"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "人的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "基调"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "7"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " **"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "最终"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "审查"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "："
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "**"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " “"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "你好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "！"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "由"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "训练"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的大型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语言"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "模型"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "很高兴"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "通过"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回答"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "问题"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "撰写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "文案"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "、"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "编写"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "代码"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "等方式"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "帮助你"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。”"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是一"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "吗"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一个"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "以"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "号"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。）"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "结尾"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "的单"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "一句"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是否"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "清晰地"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "介绍了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "“"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "我"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "”？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是否"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "提到了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "创造"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "者"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "（"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Z"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".ai"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "）"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 它"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是否"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "解释"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "了"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "目的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "/"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "功能"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "并"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "附"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "有"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "具体"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "例子"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "语气"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是否"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "恰当"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "？"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "乐于"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "助"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "人"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "且"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "友好"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "   "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " *"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "  "
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " 因此"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "，"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "这句话"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "是"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "满足"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "用户"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "请求"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "及其"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "约束"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "条件的"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "最佳"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "回应"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "。"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "你好"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "！"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "我是"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "由"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "Z"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": ".ai"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "训练"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "的大型"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "语言"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "模型"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "，"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "很高兴"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "能"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "通过"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "回答"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "问题"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "、"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "撰写"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "文案"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "、"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "编写"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "代码"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "等方式"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "帮助你"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "。"
+    },
+    {
+      "type": "usage",
+      "usage": {
+        "inputTokens": 16,
+        "outputTokens": 1014,
+        "cacheReadTokens": 0,
+        "reasoningTokens": 987
+      }
+    },
+    {
+      "type": "finish",
+      "reason": "stop"
+    }
+  ],
+  "assembled": {
+    "message": {
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "reasoning",
+          "text": "1.  **拆解用户请求：**\n    *   **核心任务：** “用一句话介绍你自己”。\n    *   **约束条件：** “用一句话”。这是一个严格的关键约束。答案必须*恰好*是一句话。多句话或片段都是不可接受的。\n    *   **目标：** 提供一个既信息丰富又引人入胜的自我介绍，同时遵守严格的“一句话”规则。\n\n2.  **识别“我”：**\n    *   “我”是一个大型语言模型。\n    *   具体来说，我是Z.ai训练的大型语言模型。\n    *   我的目的是帮助用户完成各种任务，例如回答问题、生成文本、翻译语言、编写代码、进行头脑风暴、发挥创意等。\n\n3.  **构思一句话介绍的核心要素：**\n    *   **身份：** 我是谁？（一个大型语言模型，一个AI助手）。\n    *   **创造者：** 谁创造了我？（Z.ai）。这能建立可信度和背景信息。\n    *   **功能/目的：** 我做什么？（帮助用户、处理信息、生成文本、回答问题、进行创造）。这是最重要的部分，因为它直接告诉用户我能为他们提供什么价值。\n    *   **特性/风格（可选但良好）：** 我如何运作？（高效、智能、多功能、可靠、富有创意）。\n\n4.  **起草 - 第一轮（初步构思）：**\n    *   “我是一个大型语言模型。” - 太过基础，没有提供价值。\n    *   “我是Z.ai训练的大型语言模型。” - 更好，但仍然有点被动。\n    *   “我是一个AI，可以帮助你完成很多任务。” - 不错，功能性够强，但漏掉了“Z.ai”这个具体身份。\n    *   “我是Z.ai训练的AI助手，可以帮助你。” - 不错，结合了身份和功能。\n    *   “我是一个由Z.ai训练的大型语言模型，旨在帮助你完成各种任务。” - 非常好，正式、信息丰富且准确。它用了“旨在”，这听起来很专业。\n\n5.  **提炼与优化 - 第二轮（使其更吸引人、更动态）：**\n    *   让我们添加一些我能力的具体例子，使其更生动。\n    *   “帮助你完成各种任务”有点笼统。什么样的任务？回答问题、撰写文案、编写代码、翻译。\n    *   我们如何将这些例子融入一个句子中而不显得笨拙？\n    *   “我是一个由Z.ai训练的大型语言模型，可以回答问题、撰写文案、编写代码，旨在为你提供帮助。” - 这有点长，但非常全面。\n    *   我们能让它更优雅吗？我们能否将例子分组？\n    *   “我是一个由Z.ai训练的大型语言模型，致力于通过回答问题、生成文本和提供创意来帮助你。” - “致力于”是一个很强的动词。“提供创意”是一个很好的补充。\n    *   让我们尝试将其构建为更个性化、更具对话性的形式。\n    *   “你好！我是由Z.ai训练的大型语言模型，很高兴能通过回答问题、撰写文案、编写代码等方式帮助你。” - “你好！”是一个很好的开场白。“很高兴能...”增加了一丝友好的色彩。例子很具体（“回答问题、撰写文案、编写代码”）。“等” (etc.) 表明还有更多功能。这是一个非常有力的竞争者。\n\n6.  **最终选择与润色：**\n    *   让我们比较一下顶尖候选者：\n        1.  “我是一个由Z.ai训练的大型语言模型，旨在帮助你完成各种任务。” - 正确但有点枯燥。\n        2.  “你好！我是由Z.ai训练的大型语言模型，很高兴能通过回答问题、撰写文案、编写代码等方式帮助你。” - 友好、信息丰富、具体，并遵循“一句话”的规则。它感觉最完整和吸引人。它使用了逗号来连接从句，这在中文句子结构中是可以接受的。它清楚地说明了身份、创造者和功能，并附有具体例子。它设定了积极且乐于助人的基调。\n\n7.  **最终审查：** “你好！我是由Z.ai训练的大型语言模型，很高兴能通过回答问题、撰写文案、编写代码等方式帮助你。”\n    *   它是一句话吗？是的。一个以句号（。）结尾的单一句子。\n    *   它是否清晰地介绍了“我”？是的。\n    *   它是否提到了创造者？是的（Z.ai）。\n    *   它是否解释了目的/功能？是的，并附有具体例子。\n    *   语气是否恰当？是的，乐于助人且友好。\n    *   因此，这句话是满足用户请求及其约束条件的最佳回应。"
+        },
+        {
+          "type": "text",
+          "text": "你好！我是由Z.ai训练的大型语言模型，很高兴能通过回答问题、撰写文案、编写代码等方式帮助你。"
+        }
+      ]
+    },
+    "usage": {
+      "inputTokens": 16,
+      "outputTokens": 1014,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 987
+    },
+    "finish": "stop"
+  }
+}

@@ -1,0 +1,721 @@
+{
+  "recorded": {
+    "provider": "zhipuai-coding-plan",
+    "model": "glm-5.4",
+    "at": "2026-12-12",
+    "source": "recorded",
+    "reviewed": true
+  },
+  "profile": {
+    "id": "glm-5.4",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "effort",
+    "structuredOutput": "json_schema",
+    "promptCaching": "automatic",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "systemPrompt": "system",
+    "toolResult": "role",
+    "supportsImageInput": true,
+    "supportsVideoInput": true,
+    "supportsAudioInput": false,
+    "supportsFileInput": true,
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0
+    }
+  },
+  "compat": {
+    "reasoningRequest": "thinking-type",
+    "reasoningField": "reasoning_content"
+  },
+  "input": {
+    "messages": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "type": "image",
+            "mime": "image/png",
+            "source": {
+              "data": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAAy0lEQVR4nO3ZsRHDMAxDUU+i/YfyLknhxp0lCCSOIv65jvEuTSJdv+Jd6gG7GaDOAHUGqDNAnQHqwgH3GKGfTwbcY8w8xDfSAJPT6QwCAJhOZGwBNqdTGDiAuH7HAALo62EDAghajxmWAaHrAUMzQML6VUMnQNr6JUMbQPL6eYMBBhjQASBZP2no8Q0YYIAB9QHlf42eACj/j+wEQPlTiRMA5U/mQg3Akq6n03QDvKH3Dc27/OlPvqX8qtg9cX4GqDNAnQHqDFBngLo/O/CEzgz27qQAAAAASUVORK5CYII="
+            }
+          },
+          {
+            "type": "text",
+            "text": "这张图片里有什么？请用一句话回答，并说出它的颜色。"
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "The"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " user"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " is"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " asking"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Chinese"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " what"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "'s"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " this"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " image"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ","
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " asking"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " me"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " to"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " answer"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " sentence"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " and"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " state"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " its"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " color"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Looking"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " at"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " the"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " image"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ","
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " I"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " see"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " a"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " red"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " circle"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " on"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " a"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " white"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " background"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " The"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " circle"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " appears"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " to"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " be"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " a"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " solid"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " red"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " color"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "The"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " question"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " is"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Chinese"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " \""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "What"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " is"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " this"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " image"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "?"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Please"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " answer"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " sentence"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ","
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " and"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " state"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " its"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " color"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\"\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "Translation"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ":"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " \""
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "What"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " is"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " this"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " image"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "?"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Please"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " answer"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " sentence"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ","
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " and"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " state"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " its"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " color"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": ".\"\n\n"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "I"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " should"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " respond"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Chinese"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " since"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " the"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " question"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " was"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " asked"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " in"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " Chinese"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " The"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " answer"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " should"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " be"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " one"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " sentence"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " describing"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " a"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " red"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": " circle"
+    },
+    {
+      "type": "reasoning-delta",
+      "id": "reasoning",
+      "text": "."
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "图片"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "里"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "有一个"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "红色的"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "圆形"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "（"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "圆"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "点"
+    },
+    {
+      "type": "text-delta",
+      "id": "text",
+      "text": "）。"
+    },
+    {
+      "type": "usage",
+      "usage": {
+        "inputTokens": 45,
+        "outputTokens": 128,
+        "cacheReadTokens": 0,
+        "reasoningTokens": 117
+      }
+    },
+    {
+      "type": "finish",
+      "reason": "stop"
+    }
+  ],
+  "assembled": {
+    "message": {
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "reasoning",
+          "text": "The user is asking in Chinese what's in this image, asking me to answer in one sentence and state its color.\n\nLooking at the image, I see a red circle on a white background. The circle appears to be a solid red color.\n\nThe question is in Chinese: \"What is in this image? Please answer in one sentence, and state its color.\"\n\nTranslation: \"What is in this image? Please answer in one sentence, and state its color.\"\n\nI should respond in Chinese since the question was asked in Chinese. The answer should be one sentence describing a red circle."
+        },
+        {
+          "type": "text",
+          "text": "图片里有一个红色的圆形（圆点）。"
+        }
+      ]
+    },
+    "usage": {
+      "inputTokens": 45,
+      "outputTokens": 128,
+      "cacheReadTokens": 0,
+      "reasoningTokens": 117
+    },
+    "finish": "stop"
+  }
+}
