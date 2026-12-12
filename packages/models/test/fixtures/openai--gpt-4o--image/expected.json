@@ -51,5 +51,9 @@
     { "type": "text-delta", "id": "text", "text": "A tiny" },
     { "type": "text-delta", "id": "text", "text": " image." },
     { "type": "finish", "reason": "stop" }
-  ]
+  ],
+  "assembled": {
+    "message": { "role": "assistant", "parts": [{ "type": "text", "text": "A tiny image." }] },
+    "finish": "stop"
+  }
 }

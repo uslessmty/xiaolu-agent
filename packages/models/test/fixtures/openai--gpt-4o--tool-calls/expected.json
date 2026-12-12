@@ -66,5 +66,16 @@
     { "type": "tool-call-delta", "id": "tc:0", "inputDelta": "\"Paris\"}" },
     { "type": "finish", "reason": "tool-calls" },
     { "type": "usage", "usage": { "inputTokens": 58, "outputTokens": 24 } }
-  ]
+  ],
+  "assembled": {
+    "message": {
+      "role": "assistant",
+      "parts": [
+        { "type": "tool-call", "id": "call_weather", "name": "get_weather", "input": { "city": "Paris" } },
+        { "type": "tool-call", "id": "call_time", "name": "get_time", "input": { "city": "Tokyo" } }
+      ]
+    },
+    "usage": { "inputTokens": 58, "outputTokens": 24 },
+    "finish": "tool-calls"
+  }
 }

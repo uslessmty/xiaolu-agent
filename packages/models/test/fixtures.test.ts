@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import type { CompatOptions, ModelProfile, ModelRequest, StreamEvent } from '@xiaolu-agent/core';
+import { assembleMessage } from '@xiaolu-agent/core';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
 import { buildChatCompletionsRequest } from '../src/openai-compatible/index.js';
@@ -44,7 +45,7 @@ describe('fixture 回放', () => {
     expect(fixtureDirectories.length).toBeGreaterThanOrEqual(4);
   });
 
-  it.each(fixtureDirectories)('%s：请求映射与响应解析都与存档一致', async directory => {
+  it.each(fixtureDirectories)('%s：请求映射、响应解析与组装都与存档一致', async directory => {
     const expected = mustRecord(parseJsonFile(directory, 'expected.json'), 'expected.json');
     const recorded = nestedRecord(expected, 'recorded');
 
@@ -82,6 +83,11 @@ describe('fixture 回放', () => {
     for await (const event of provider.stream(input, { model: profile.id })) events.push(event);
 
     expect(events).toEqual(expected.events);
+
+    // 3. 组装：事件序列 → assistant 消息、用量与结束原因。
+    expect(assembleMessage(events)).toEqual(
+      mustRecord(expected['assembled'], 'expected.json 的 assembled'),
+    );
   });
 });
 

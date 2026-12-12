@@ -42,5 +42,10 @@
     { "type": "text-delta", "id": "text", "text": "!" },
     { "type": "finish", "reason": "stop" },
     { "type": "usage", "usage": { "inputTokens": 12, "outputTokens": 3 } }
-  ]
+  ],
+  "assembled": {
+    "message": { "role": "assistant", "parts": [{ "type": "text", "text": "Hello!" }] },
+    "usage": { "inputTokens": 12, "outputTokens": 3 },
+    "finish": "stop"
+  }
 }

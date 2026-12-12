@@ -8,31 +8,16 @@ import type {
   StreamOptions,
 } from '@xiaolu-agent/core';
 import type { ModelRequest } from '@xiaolu-agent/core';
-import { ConfigError, mergeCompat } from '@xiaolu-agent/core';
+import { ConfigError, mergeCompat, OPEN_PROVIDER_DEFAULT_PROFILE } from '@xiaolu-agent/core';
 
 import type { StreamTimeouts } from '../internal/http.js';
 import { DEFAULT_STREAM_TIMEOUTS, postStream } from '../internal/http.js';
 import { buildChatCompletionsRequest } from './request.js';
 import { parseChatCompletionsStream } from './stream.js';
 
-const CHAT_COMPLETIONS_PATH = '/chat/completions';
+export { OPEN_PROVIDER_DEFAULT_PROFILE };
 
-/** 没有模型表的厂商：任意模型 id 都按这组保守能力位处理。 */
-export const OPEN_PROVIDER_DEFAULT_PROFILE: Omit<ModelProfile, 'id'> = {
-  supportsTools: true,
-  supportsParallelToolCalls: false,
-  reasoning: 'none',
-  structuredOutput: 'none',
-  supportsImageInput: false,
-  supportsVideoInput: false,
-  supportsAudioInput: false,
-  supportsFileInput: false,
-  promptCaching: 'none',
-  contextWindow: 128_000,
-  maxOutputTokens: 8_192,
-  systemPrompt: 'system',
-  toolResult: 'role',
-};
+const CHAT_COMPLETIONS_PATH = '/chat/completions';
 
 export interface ChatCompletionsOptions {
   /** 厂商 id，也是 ModelProvider.id；配置问题的路径以它开头。 */

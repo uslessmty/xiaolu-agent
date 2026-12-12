@@ -48,5 +48,10 @@
       "type": "usage",
       "usage": { "inputTokens": 20, "outputTokens": 40, "cacheReadTokens": 8, "reasoningTokens": 24 }
     }
-  ]
+  ],
+  "assembled": {
+    "message": { "role": "assistant", "parts": [{ "type": "text", "text": "Hi" }] },
+    "usage": { "inputTokens": 20, "outputTokens": 40, "cacheReadTokens": 8, "reasoningTokens": 24 },
+    "finish": "stop"
+  }
 }
