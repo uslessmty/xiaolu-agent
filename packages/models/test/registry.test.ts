@@ -1,5 +1,5 @@
 import type { ModelProfile, ProviderConfig, ReasoningMode } from '@xiaolu-agent/core';
-import { ConfigError, DEFAULT_COMPAT, mergeCompat } from '@xiaolu-agent/core';
+import { DEFAULT_COMPAT, mergeCompat } from '@xiaolu-agent/core';
 import { startFakeModel } from '@xiaolu-agent/fake-model';
 import { describe, expect, it } from 'vitest';
 
@@ -275,26 +275,49 @@ describe('内置注册表：模型', () => {
     }
   });
 
-  it.each(['deepseek', 'kimi'])(
-    '%s 不发思考控制参数：只声明思考字段名，其余回落默认值；带思考参数的请求在发出去之前就被拒绝',
-    async name => {
-      const config = providerConfigOf(name);
+  it('不写 compat 的字段回落到默认值：DeepSeek 与智谱只覆盖思考相关的三项', () => {
+    expect(
+      mergeCompat(
+        modelsOf('deepseek')[0] ?? OPEN_PROVIDER_PROFILE_STUB,
+        providerConfigOf('deepseek'),
+      ),
+    ).toEqual({
+      ...DEFAULT_COMPAT,
+      reasoningRequest: 'thinking-type',
+      reasoningField: 'reasoning_content',
+      dropTemperatureForReasoning: true,
+    });
+  });
 
-      expect(mergeCompat(modelsOf(name)[0] ?? OPEN_PROVIDER_PROFILE_STUB, config)).toEqual({
-        ...DEFAULT_COMPAT,
-        reasoningField: 'reasoning_content',
-      });
-      for (const model of config.models ?? []) {
-        await expect(
-          buildChatCompletionsRequest(
-            {
-              messages: [{ role: 'user', parts: [{ type: 'text', text: 'hi' }] }],
-              params: { reasoning: { effort: 'low' } },
-            },
-            { profile: model, resolvedCompat: mergeCompat(model, config) },
-          ),
-        ).rejects.toBeInstanceOf(ConfigError);
-      }
+  it.each([
+    [
+      'deepseek',
+      'deepseek-flash',
+      { thinking: { type: 'enabled' }, reasoning_effort: 'low' },
+      false,
+    ],
+    ['kimi', 'kimi-k3', { reasoning_effort: 'low' }, true],
+  ] as const)(
+    '%s：--effort low 按官方文档写明的字段发出去',
+    async (name, modelId, thinkingFields, sendsTemperature) => {
+      const config = providerConfigOf(name);
+      const model = modelsOf(name).find(candidate => candidate.id === modelId);
+      const compat = config.compat;
+      if (model === undefined || compat === undefined) throw new Error(`注册表数据不完整：${name}`);
+
+      const body = await buildChatCompletionsRequest(
+        {
+          messages: [{ role: 'user', parts: [{ type: 'text', text: 'hi' }] }],
+          params: { reasoning: { effort: 'low' }, maxTokens: 64, temperature: 0.2 },
+        },
+        { profile: model, compat },
+      );
+
+      expect(body).toMatchObject(thinkingFields);
+      expect(body).toHaveProperty('max_tokens', 64);
+      // DeepSeek 的思考模式下采样参数不生效，不发；Kimi 照发。
+      expect('temperature' in body).toBe(sendsTemperature);
+      if (name === 'kimi') expect(body).not.toHaveProperty('thinking');
     },
   );
 
