@@ -15,6 +15,7 @@ export type MediaSource =
 
 /**
  * 消息的语义部件。跨厂商有相同语义的内容归一为部件；只有原厂适配器看得懂的信息放 providerMeta。
+ * 媒体部件分两条：`file` 必带 `name`，因为厂商的文件块需要文件名。
  */
 export type Part =
   | ({ readonly type: 'text'; readonly text: string; readonly cache?: boolean } & WithProviderMeta)
@@ -37,9 +38,15 @@ export type Part =
       readonly isError?: boolean;
     } & WithProviderMeta)
   | ({
-      readonly type: 'image' | 'video' | 'audio' | 'file';
+      readonly type: 'image' | 'video' | 'audio';
       readonly mime: string;
       readonly source: MediaSource;
+    } & WithProviderMeta)
+  | ({
+      readonly type: 'file';
+      readonly mime: string;
+      readonly source: MediaSource;
+      readonly name: string;
     } & WithProviderMeta);
 
 export interface Message extends WithProviderMeta {

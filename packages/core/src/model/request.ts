@@ -1,3 +1,4 @@
+import type { ReasoningEffort } from './capabilities.js';
 import type { Message } from './message.js';
 
 /** JSON Schema 的真身：SDK 不解析、只透传给厂商。 */
@@ -12,7 +13,7 @@ export interface ToolDefinition {
 /** 与 ModelCapabilities.reasoning 对应：onoff 取 enabled，effort 取 effort，budget 取 budgetTokens。 */
 export type ReasoningParams =
   | { readonly enabled: boolean }
-  | { readonly effort: 'low' | 'medium' | 'high' }
+  | { readonly effort: ReasoningEffort }
   | { readonly budgetTokens: number };
 
 export interface RequestParams {

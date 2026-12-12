@@ -1,4 +1,5 @@
 import type { ModelProfile } from '../model/capabilities.js';
+import type { CompatOptions } from '../model/compat.js';
 import type { PermissionRule } from '../permissions/rule.js';
 
 export type ConfigSource = 'builtin' | 'user' | 'project' | 'cli';
@@ -7,8 +8,12 @@ export type ProviderKind = 'openai' | 'anthropic' | 'gemini' | 'openai-compatibl
 
 export interface ProviderConfig {
   readonly kind: ProviderKind;
+  /** 展示名：models list / auth login 用。 */
+  readonly name?: string;
   readonly baseUrl?: string;
   readonly apiKeyEnv?: string;
+  /** 仅 openai-compatible 厂商可写，由 cli 的配置校验把关。 */
+  readonly compat?: CompatOptions;
   readonly models?: readonly ModelProfile[];
 }
 

@@ -5,8 +5,8 @@ import type { Usage } from './usage.js';
 export type FinishReason = 'stop' | 'tool-calls' | 'length' | 'content-filter' | 'unknown';
 
 /**
- * 适配器吐出的归一化增量。id 是内容块序号（OpenAI 的 index、Anthropic 的 block index、Gemini 的 part index），
- * 同一个 id 的增量属于同一个部件。
+ * 适配器吐出的归一化增量。id 标识增量属于哪个部件：同一个 id 的增量属于同一个部件，取值由各线路的适配器约定
+ * （chat.completions 线路为 'text'、'reasoning'、'tc:<index>'），core 按 id 组装。
  */
 export type StreamEvent =
   | { readonly type: 'text-delta'; readonly id: string; readonly text: string }
