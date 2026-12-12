@@ -81,6 +81,7 @@ async function handleRequest(
     });
     return;
   }
+  if (nextResponse.delayMs !== undefined) await sleep(nextResponse.delayMs);
   if (nextResponse.kind === 'json') {
     writeJson(response, nextResponse.status, nextResponse.body, nextResponse.headers);
     return;
@@ -98,6 +99,8 @@ async function writeEventStream(
     'cache-control': 'no-cache',
     connection: 'keep-alive',
   });
+  // 先把响应头发出去：Node 默认把响应头压到第一块正文才发，那样"头已到、首块不来"的脚本就模拟不出来。
+  response.flushHeaders();
   const completionId = `chatcmpl-${Date.now().toString(36)}`;
   const createdAt = Math.floor(Date.now() / 1000);
   for (const chunk of chunks) {
@@ -108,14 +111,16 @@ async function writeEventStream(
     const frame =
       chunk === 'done'
         ? { data: '[DONE]' }
-        : { data: JSON.stringify(completionChunk(chunk, completionId, createdAt, modelName)) };
+        : 'raw' in chunk
+          ? { data: JSON.stringify(chunk.raw) }
+          : { data: JSON.stringify(completionChunk(chunk, completionId, createdAt, modelName)) };
     response.write(formatSseFrame(frame));
   }
   response.end();
 }
 
 function completionChunk(
-  chunk: Exclude<FakeChunk, 'done'>,
+  chunk: Exclude<FakeChunk, 'done' | { readonly raw: object }>,
   completionId: string,
   createdAt: number,
   modelName: string,

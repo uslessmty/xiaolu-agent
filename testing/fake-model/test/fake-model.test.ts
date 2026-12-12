@@ -23,6 +23,11 @@ const greetingScript: FakeScript = [
   },
 ];
 
+/** 响应级与首帧级延迟的测试值。 */
+const responseDelayMs = 120;
+/** 计时断言的余量：定时器只会晚、不会早，所以只断言"不早于"并留一点抖动空间。 */
+const timingSlackMs = 20;
+
 const openServers: FakeModelServer[] = [];
 
 afterEach(async () => {
@@ -107,6 +112,72 @@ describe('startFakeModel', () => {
       .map((arrival, index) => arrival - (arrivalTimes[index] ?? arrival));
     expect(arrivalTimes).toHaveLength(3);
     expect(gapsBetweenFrames[0]).toBeGreaterThanOrEqual(60);
+  });
+
+  it('raw 帧原样发出：不包 choices，字节与脚本一致', async () => {
+    const errorFrame = { error: { code: '1302', message: 'rate limit' } };
+    const server = await startTrackedServer([
+      { kind: 'stream', chunks: [{ delta: { content: 'a' } }, { raw: errorFrame }, 'done'] },
+    ]);
+
+    const response = await postChatCompletion(server);
+    const frames = (await response.text()).split('\n\n').filter(frame => frame.length > 0);
+
+    expect(frames).toHaveLength(3);
+    expect(frames[0]).toMatch(/^data: \{"id":/);
+    expect(frames[1]).toBe(`data: ${JSON.stringify(errorFrame)}`);
+    expect(frames[2]).toBe('data: [DONE]');
+    expect(frames[1]).not.toContain('choices');
+  });
+
+  it('json 响应的 delayMs 推迟响应头的到达', async () => {
+    const server = await startTrackedServer([
+      {
+        kind: 'json',
+        status: 500,
+        body: { error: { message: 'later' } },
+        delayMs: responseDelayMs,
+      },
+    ]);
+
+    const startedAt = Date.now();
+    const response = await postChatCompletion(server);
+
+    expect(response.status).toBe(500);
+    expect(Date.now() - startedAt).toBeGreaterThanOrEqual(responseDelayMs - timingSlackMs);
+  });
+
+  it('流式响应的 delayMs 推迟响应头；首帧自带的 delayMs 推迟的是首帧', async () => {
+    const server = await startTrackedServer([
+      {
+        kind: 'stream',
+        delayMs: responseDelayMs,
+        chunks: [
+          { delta: { content: 'a' }, delayMs: responseDelayMs },
+          { delta: { content: 'b' } },
+          'done',
+        ],
+      },
+    ]);
+
+    const startedAt = Date.now();
+    const response = await postChatCompletion(server);
+    const headersArrivedAfter = Date.now() - startedAt;
+    const arrivals: { readonly data: string; readonly afterMs: number }[] = [];
+    for await (const frame of parseSseStream(response.body ?? emptyStream())) {
+      arrivals.push({ data: frame.data, afterMs: Date.now() - startedAt });
+    }
+
+    expect(arrivals.map(arrival => arrival.data)).toEqual([
+      expect.stringContaining('"content":"a"'),
+      expect.stringContaining('"content":"b"'),
+      '[DONE]',
+    ]);
+    expect(headersArrivedAfter).toBeGreaterThanOrEqual(responseDelayMs - timingSlackMs);
+    const firstFrame = arrivals[0];
+    expect(firstFrame?.afterMs ?? 0).toBeGreaterThanOrEqual(
+      headersArrivedAfter + responseDelayMs - timingSlackMs,
+    );
   });
 
   it('脚本用尽后再来的请求得到 500', async () => {
