@@ -1,1 +1,1 @@
-export {};
+export { builtinConfig } from './data.js';
