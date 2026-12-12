@@ -1,0 +1,70 @@
+{
+  "recorded": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "at": "2026-12-12",
+    "source": "openai-docs",
+    "reviewed": true,
+    "doc": "https://platform.openai.com/docs/guides/function-calling"
+  },
+  "profile": {
+    "id": "gpt-4o",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "none",
+    "structuredOutput": "json_schema",
+    "supportsImageInput": true,
+    "supportsVideoInput": false,
+    "supportsAudioInput": false,
+    "supportsFileInput": false,
+    "promptCaching": "none",
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
+    "systemPrompt": "system",
+    "toolResult": "role"
+  },
+  "compat": {
+    "auth": "bearer",
+    "reasoningRequest": "openai-effort",
+    "maxTokensField": "by-reasoning",
+    "sendStreamOptions": true,
+    "dropTemperatureForReasoning": true
+  },
+  "input": {
+    "messages": [
+      {
+        "role": "user",
+        "parts": [{ "type": "text", "text": "What is the weather in Paris and the time in Tokyo?" }]
+      }
+    ],
+    "tools": [
+      {
+        "name": "get_weather",
+        "description": "查某个城市的天气",
+        "inputSchema": {
+          "type": "object",
+          "properties": { "city": { "type": "string" } },
+          "required": ["city"]
+        }
+      },
+      {
+        "name": "get_time",
+        "description": "查某个城市的当前时间",
+        "inputSchema": {
+          "type": "object",
+          "properties": { "city": { "type": "string" } },
+          "required": ["city"]
+        }
+      }
+    ]
+  },
+  "events": [
+    { "type": "tool-call-start", "id": "tc:0", "toolCallId": "call_weather", "name": "get_weather" },
+    { "type": "tool-call-start", "id": "tc:1", "toolCallId": "call_time", "name": "get_time" },
+    { "type": "tool-call-delta", "id": "tc:0", "inputDelta": "{\"city\":" },
+    { "type": "tool-call-delta", "id": "tc:1", "inputDelta": "{\"city\":\"Tokyo\"}" },
+    { "type": "tool-call-delta", "id": "tc:0", "inputDelta": "\"Paris\"}" },
+    { "type": "finish", "reason": "tool-calls" },
+    { "type": "usage", "usage": { "inputTokens": 58, "outputTokens": 24 } }
+  ]
+}

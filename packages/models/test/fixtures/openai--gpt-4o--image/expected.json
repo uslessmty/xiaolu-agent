@@ -1,0 +1,55 @@
+{
+  "recorded": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "at": "2026-12-12",
+    "source": "openai-docs",
+    "reviewed": true,
+    "doc": "https://platform.openai.com/docs/guides/images-vision"
+  },
+  "profile": {
+    "id": "gpt-4o",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "none",
+    "structuredOutput": "json_schema",
+    "supportsImageInput": true,
+    "supportsVideoInput": false,
+    "supportsAudioInput": false,
+    "supportsFileInput": false,
+    "promptCaching": "none",
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
+    "systemPrompt": "system",
+    "toolResult": "role"
+  },
+  "compat": {
+    "auth": "bearer",
+    "reasoningRequest": "openai-effort",
+    "maxTokensField": "by-reasoning",
+    "sendStreamOptions": true,
+    "dropTemperatureForReasoning": true
+  },
+  "input": {
+    "messages": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "type": "image",
+            "mime": "image/png",
+            "source": {
+              "data": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhXmK+wAAAABJRU5ErkJggg=="
+            }
+          },
+          { "type": "text", "text": "What is in this image?" }
+        ]
+      }
+    ]
+  },
+  "events": [
+    { "type": "text-delta", "id": "text", "text": "A tiny" },
+    { "type": "text-delta", "id": "text", "text": " image." },
+    { "type": "finish", "reason": "stop" }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "recorded": {
+    "provider": "openai",
+    "model": "gpt-5.4",
+    "at": "2026-12-12",
+    "source": "openai-docs",
+    "reviewed": true,
+    "doc": "https://platform.openai.com/docs/guides/reasoning"
+  },
+  "profile": {
+    "id": "gpt-5.4",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "effort",
+    "structuredOutput": "json_schema",
+    "supportsImageInput": true,
+    "supportsVideoInput": false,
+    "supportsAudioInput": false,
+    "supportsFileInput": true,
+    "promptCaching": "automatic",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "systemPrompt": "developer",
+    "toolResult": "role"
+  },
+  "compat": {
+    "auth": "bearer",
+    "reasoningRequest": "openai-effort",
+    "maxTokensField": "by-reasoning",
+    "sendStreamOptions": true,
+    "dropTemperatureForReasoning": true
+  },
+  "input": {
+    "messages": [
+      { "role": "system", "parts": [{ "type": "text", "text": "You are terse." }] },
+      { "role": "user", "parts": [{ "type": "text", "text": "Say hello." }] }
+    ],
+    "params": {
+      "maxTokens": 1000,
+      "temperature": 0.7,
+      "reasoning": { "effort": "high" }
+    }
+  },
+  "events": [
+    { "type": "text-delta", "id": "text", "text": "Hi" },
+    { "type": "finish", "reason": "stop" },
+    {
+      "type": "usage",
+      "usage": { "inputTokens": 20, "outputTokens": 40, "cacheReadTokens": 8, "reasoningTokens": 24 }
+    }
+  ]
+}

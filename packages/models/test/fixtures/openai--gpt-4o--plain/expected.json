@@ -1,0 +1,46 @@
+{
+  "recorded": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "at": "2026-12-12",
+    "source": "openai-docs",
+    "reviewed": true,
+    "doc": "https://platform.openai.com/docs/api-reference/chat-streaming"
+  },
+  "profile": {
+    "id": "gpt-4o",
+    "supportsTools": true,
+    "supportsParallelToolCalls": true,
+    "reasoning": "none",
+    "structuredOutput": "json_schema",
+    "supportsImageInput": true,
+    "supportsVideoInput": false,
+    "supportsAudioInput": false,
+    "supportsFileInput": false,
+    "promptCaching": "none",
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
+    "systemPrompt": "system",
+    "toolResult": "role"
+  },
+  "compat": {
+    "auth": "bearer",
+    "reasoningRequest": "openai-effort",
+    "maxTokensField": "by-reasoning",
+    "sendStreamOptions": true,
+    "dropTemperatureForReasoning": true
+  },
+  "input": {
+    "messages": [
+      { "role": "system", "parts": [{ "type": "text", "text": "You are terse." }] },
+      { "role": "user", "parts": [{ "type": "text", "text": "Say hello." }] }
+    ],
+    "params": { "maxTokens": 100, "temperature": 0.5 }
+  },
+  "events": [
+    { "type": "text-delta", "id": "text", "text": "Hello" },
+    { "type": "text-delta", "id": "text", "text": "!" },
+    { "type": "finish", "reason": "stop" },
+    { "type": "usage", "usage": { "inputTokens": 12, "outputTokens": 3 } }
+  ]
+}

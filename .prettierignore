@@ -2,3 +2,6 @@ pnpm-lock.yaml
 **/dist/
 **/coverage/
 *.tsbuildinfo
+
+# 录制产物是厂商响应的原文，不参与格式检查
+packages/models/test/fixtures/
