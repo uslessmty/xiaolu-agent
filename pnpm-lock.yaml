@@ -241,6 +241,10 @@ importers:
       '@xiaolu-agent/core':
         specifier: workspace:*
         version: link:../core
+    devDependencies:
+      '@xiaolu-agent/fake-model':
+        specifier: workspace:*
+        version: link:../../testing/fake-model
 
   packages/otel:
     dependencies:
