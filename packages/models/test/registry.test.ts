@@ -1,10 +1,11 @@
 import type { ModelProfile, ProviderConfig, ReasoningMode } from '@xiaolu-agent/core';
-import { DEFAULT_COMPAT, mergeCompat } from '@xiaolu-agent/core';
+import { ConfigError, DEFAULT_COMPAT, mergeCompat } from '@xiaolu-agent/core';
 import { startFakeModel } from '@xiaolu-agent/fake-model';
 import { describe, expect, it } from 'vitest';
 
 import { createProviders } from '../src/index.js';
 import { createOpenAiProvider } from '../src/openai/index.js';
+import { buildChatCompletionsRequest } from '../src/openai-compatible/index.js';
 import { builtinConfig } from '../src/registry/data.js';
 
 /** 视频上限没在厂商文档里核对过的模型：这些模型的 videoInputLimits 允许缺省。 */
@@ -274,19 +275,28 @@ describe('内置注册表：模型', () => {
     }
   });
 
-  it('不写 compat 的字段回落到默认值：DeepSeek 与智谱只覆盖思考相关的三项', () => {
-    expect(
-      mergeCompat(
-        modelsOf('deepseek')[0] ?? OPEN_PROVIDER_PROFILE_STUB,
-        providerConfigOf('deepseek'),
-      ),
-    ).toEqual({
-      ...DEFAULT_COMPAT,
-      reasoningRequest: 'thinking-type',
-      reasoningField: 'reasoning_content',
-      dropTemperatureForReasoning: true,
-    });
-  });
+  it.each(['deepseek', 'kimi'])(
+    '%s 不发思考控制参数：只声明思考字段名，其余回落默认值；带思考参数的请求在发出去之前就被拒绝',
+    async name => {
+      const config = providerConfigOf(name);
+
+      expect(mergeCompat(modelsOf(name)[0] ?? OPEN_PROVIDER_PROFILE_STUB, config)).toEqual({
+        ...DEFAULT_COMPAT,
+        reasoningField: 'reasoning_content',
+      });
+      for (const model of config.models ?? []) {
+        await expect(
+          buildChatCompletionsRequest(
+            {
+              messages: [{ role: 'user', parts: [{ type: 'text', text: 'hi' }] }],
+              params: { reasoning: { effort: 'low' } },
+            },
+            { profile: model, resolvedCompat: mergeCompat(model, config) },
+          ),
+        ).rejects.toBeInstanceOf(ConfigError);
+      }
+    },
+  );
 
   it('模型级 compat 覆盖厂商级：不思考的 qwen3.5-omni-plus 不发思考开关', () => {
     const config = providerConfigOf('dashscope');

@@ -12,10 +12,12 @@ const THINKING_TYPE_STRATEGY: CompatOptions = {
   reasoningField: 'reasoning_content',
 };
 
-/** deepseek 与智谱的思考控制形状相同（thinking.type 开关 + 顶层 reasoning_effort）；思考模式下采样参数不生效。 */
-const DEEPSEEK_THINKING: CompatOptions = {
-  ...THINKING_TYPE_STRATEGY,
-  dropTemperatureForReasoning: true,
+/**
+ * 只读思考内容、不控制思考：请求里不带任何思考参数，交给厂商的默认档位；流里的思考内容从 reasoning_content 读。
+ * DeepSeek 与 Kimi 的思考控制只有文档依据，所以走这条最保守的线路。
+ */
+const THINKING_CONTENT_ONLY: CompatOptions = {
+  reasoningField: 'reasoning_content',
 };
 
 const QWEN_VIDEO_LIMITS = { maxInlineBytes: 7_500_000, maxDurationSeconds: 7200 } as const;
@@ -851,7 +853,7 @@ export const builtinConfig: ConfigLayer = {
         name: 'DeepSeek',
         baseUrl: 'https://api.deepseek.com',
         apiKeyEnv: 'DEEPSEEK_API_KEY',
-        compat: DEEPSEEK_THINKING,
+        compat: THINKING_CONTENT_ONLY,
         models: [
           {
             id: 'deepseek-flash',
@@ -975,7 +977,7 @@ export const builtinConfig: ConfigLayer = {
         name: 'Moonshot（Kimi）',
         baseUrl: 'https://api.moonshot.cn/v1',
         apiKeyEnv: 'MOONSHOT_API_KEY',
-        compat: { reasoningRequest: 'openai-effort', reasoningField: 'reasoning_content' },
+        compat: THINKING_CONTENT_ONLY,
         models: [
           {
             id: 'kimi-k3',
