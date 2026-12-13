@@ -17,3 +17,8 @@ export class ConfigError extends Error {
     this.issues = issues;
   }
 }
+
+/** 按形状判别（带 issues 数组的 Error），来自另一个模块副本的 ConfigError 同样成立。 */
+export function isConfigError(error: unknown): error is ConfigError {
+  return error instanceof Error && 'issues' in error && Array.isArray(error.issues);
+}
