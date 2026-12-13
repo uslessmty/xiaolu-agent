@@ -6,7 +6,7 @@ const CONFIG_FILE_NAME = 'config.json';
 /** 设了它就用它替代 home 目录（用户级配置与 .env 都跟着走）。 */
 const HOME_OVERRIDE_VARIABLE = 'XIAOLU_AGENT_HOME';
 
-export interface UserConfigPathOptions {
+export interface UserDirectoryOptions {
   readonly env: Record<string, string | undefined>;
   readonly homeDir: string;
 }
@@ -16,11 +16,16 @@ export interface ProjectConfigSearchOptions {
   readonly homeDir: string;
 }
 
-/** 用户级配置的路径：`${XIAOLU_AGENT_HOME ?? homeDir}/.xiaolu-agent/config.json`。 */
-export function userConfigPath(options: UserConfigPathOptions): string {
+/** 用户目录下的 `.xiaolu-agent`：配置文件与 .env 都放在这里；`XIAOLU_AGENT_HOME` 替代的是 home 目录。 */
+export function userDirectory(options: UserDirectoryOptions): string {
   const override = options.env[HOME_OVERRIDE_VARIABLE];
   const home = override !== undefined && override.length > 0 ? override : options.homeDir;
-  return join(home, CONFIG_DIRECTORY, CONFIG_FILE_NAME);
+  return join(home, CONFIG_DIRECTORY);
+}
+
+/** 用户级配置的路径：`${XIAOLU_AGENT_HOME ?? homeDir}/.xiaolu-agent/config.json`。 */
+export function userConfigPath(options: UserDirectoryOptions): string {
+  return join(userDirectory(options), CONFIG_FILE_NAME);
 }
 
 /**

@@ -1,5 +1,9 @@
 import { parseArgs } from 'node:util';
 
+export * from './auth/dotenv.js';
+export * from './auth/inject.js';
+export * from './auth/keychain.js';
+export * from './auth/store.js';
 export * from './config/discover.js';
 export * from './config/jsonc.js';
 export * from './config/load.js';
