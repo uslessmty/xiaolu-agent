@@ -1,5 +1,10 @@
 import { parseArgs } from 'node:util';
 
+export * from './config/discover.js';
+export * from './config/jsonc.js';
+export * from './config/load.js';
+export * from './config/schema/index.js';
+
 export interface CliOutput {
   readonly writeStdout: (text: string) => void;
   readonly writeStderr: (text: string) => void;
