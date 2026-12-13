@@ -13,6 +13,7 @@ import { createModelCatalog, isConfigError, mergeConfig } from '@xiaolu-agent/co
 import { builtinConfig } from '@xiaolu-agent/models/registry';
 import type { ErrorObject, ValidateFunction } from 'ajv';
 
+import { providerNeedsApiKey } from '../auth/status.js';
 import { findProjectConfig, userConfigPath } from './discover.js';
 import { parseJsonc } from './jsonc.js';
 import { createValidator } from './schema/index.js';
@@ -31,10 +32,20 @@ export interface LoadConfigOptions {
   readonly cwd: string;
 }
 
+/** 一个厂商是哪几层定义的，以及它当前的模型表来自哪一层。 */
+export interface ProviderOrigin {
+  /** 定义了这个厂商的层，按优先级从低到高。 */
+  readonly layers: readonly ConfigSource[];
+  /** 当前生效的模型表来自哪一层；厂商没有模型表时省略。 */
+  readonly modelsFrom?: ConfigSource;
+}
+
 export interface LoadedConfig {
   readonly merged: MergedConfig;
   /** 实际参与合并的层，按优先级从低到高。 */
   readonly layers: readonly LayerInfo[];
+  /** 每个厂商的来源：哪几层定义了它、模型表来自哪一层。 */
+  readonly providerOrigins: Readonly<Record<string, ProviderOrigin>>;
   /** 配置问题；非空时调用方应当拒绝继续。 */
   readonly issues: readonly ConfigIssue[];
   /** 提醒，不影响退出码。 */
@@ -91,7 +102,29 @@ export function loadConfig(options: LoadConfigOptions): LoadedConfig {
 
   const merged = mergeConfig(layers);
   if (issues.length === 0) checkReferences(issues, layers, merged);
-  return { merged, layers: layerInfos, issues, warnings: proxyWarnings(options.env) };
+  return {
+    merged,
+    layers: layerInfos,
+    providerOrigins: providerOriginsOf(layers),
+    issues,
+    warnings: proxyWarnings(options.env),
+  };
+}
+
+function providerOriginsOf(
+  layers: readonly ConfigLayer[],
+): Readonly<Record<string, ProviderOrigin>> {
+  const origins: Record<string, { layers: ConfigSource[]; modelsFrom?: ConfigSource }> = {};
+  for (const layer of layers) {
+    for (const [name, provider] of Object.entries(layer.config.providers ?? {})) {
+      const origin = origins[name] ?? { layers: [] };
+      origin.layers.push(layer.source);
+      // 模型表整表替换，所以后一层一旦写了 models，就以它为准。
+      if ((provider.models ?? []).length > 0) origin.modelsFrom = layer.source;
+      origins[name] = origin;
+    }
+  }
+  return origins;
 }
 
 /** 读一层配置：文件不存在不算错；语法错误或 schema 不过都转成问题并放弃这一层。 */
@@ -213,7 +246,7 @@ function checkReferences(
     }
   }
   for (const [name, provider] of Object.entries(merged.config.providers ?? {})) {
-    if (needsApiKey(provider) && provider.apiKeyEnv === undefined) {
+    if (providerNeedsApiKey(provider) && provider.apiKeyEnv === undefined) {
       issues.push({
         path: `providers.${name}.apiKeyEnv`,
         message:
@@ -263,11 +296,6 @@ function reportReference(
       .join('；');
     issues.push({ path, message: details, source });
   }
-}
-
-function needsApiKey(provider: ProviderConfig): boolean {
-  const usesKey = provider.kind === 'openai' || provider.kind === 'openai-compatible';
-  return usesKey && (provider.compat?.auth ?? 'bearer') !== 'none';
 }
 
 /** 这一项是哪一层定的：取优先级最高的那一层。 */
