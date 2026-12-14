@@ -21,6 +21,8 @@ export type {
 export interface ProviderFactoryOptions {
   readonly fetch?: typeof globalThis.fetch;
   readonly mediaStore?: MediaStore;
+  /** 各线路读 key 的环境变量表；缺省读进程环境。 */
+  readonly env?: Readonly<Record<string, string | undefined>>;
 }
 
 /**
@@ -70,6 +72,7 @@ function compatibleOptionsOf(
     profiles,
     ...(options.fetch === undefined ? {} : { fetch: options.fetch }),
     ...(options.mediaStore === undefined ? {} : { mediaStore: options.mediaStore }),
+    ...(options.env === undefined ? {} : { env: options.env }),
     ...(providerConfig.compat === undefined ? {} : { compat: providerConfig.compat }),
   };
 }

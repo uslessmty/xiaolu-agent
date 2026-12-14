@@ -6,6 +6,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 
 import { USAGE } from '../src/index.js';
 import { createCliHarness, removeTemporaryDirectories } from './support/cli.js';
+import { isolatedProcessEnv } from './support/run.js';
 
 afterEach(removeTemporaryDirectories);
 
@@ -113,13 +114,6 @@ describe('run：全局', () => {
 describe('dist/cli.js', () => {
   const cliPath = fileURLToPath(new URL('../dist/cli.js', import.meta.url));
 
-  function isolatedEnv(home: string): NodeJS.ProcessEnv {
-    const env: NodeJS.ProcessEnv = { XIAOLU_AGENT_HOME: home };
-    const systemRoot = process.env['SystemRoot'];
-    if (systemRoot !== undefined) env['SystemRoot'] = systemRoot;
-    return env;
-  }
-
   it('--version 打印 package.json 里的版本号并以 0 退出', () => {
     const result = spawnSync(process.execPath, [cliPath, '--version'], { encoding: 'utf8' });
 
@@ -149,7 +143,7 @@ describe('dist/cli.js', () => {
     const result = spawnSync(process.execPath, [cliPath, 'models', 'list', '--json'], {
       encoding: 'utf8',
       cwd: harness.sandbox.cwd,
-      env: isolatedEnv(harness.sandbox.home),
+      env: isolatedProcessEnv(harness.sandbox.home),
     });
 
     expect(result.status).toBe(0);

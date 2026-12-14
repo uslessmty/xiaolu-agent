@@ -372,6 +372,31 @@ describe('openai 线路与 createProviders', () => {
     expect(providers.get('relay')?.id).toBe('relay');
   });
 
+  it('注入 env 时 key 只认注入的那份，不读进程环境；两条线路都一样', async () => {
+    const server = await startTrackedServer([...PLAIN_STREAM, ...PLAIN_STREAM]);
+    // 进程环境里留着 beforeEach 设的值：注入的表会把它完全盖掉。
+    const providers = createProviders(
+      {
+        providers: {
+          relay: { kind: 'openai-compatible', baseUrl: server.url, apiKeyEnv: KEY_ENV },
+          official: { kind: 'openai', baseUrl: server.url, apiKeyEnv: KEY_ENV },
+        },
+      },
+      { env: { [KEY_ENV]: 'from-injected-env' } },
+    );
+
+    for (const id of ['relay', 'official']) {
+      const provider = providers.get(id);
+      if (provider === undefined) throw new Error(`缺少线路 ${id}`);
+      await eventsOf(provider);
+    }
+
+    expect(server.requests.map(request => request.headers.authorization)).toEqual([
+      'Bearer from-injected-env',
+      'Bearer from-injected-env',
+    ]);
+  });
+
   it('openai-compatible 厂商缺 baseUrl → ConfigError 带路径', () => {
     expect(() => createProviders({ providers: { relay: { kind: 'openai-compatible' } } })).toThrow(
       ConfigError,

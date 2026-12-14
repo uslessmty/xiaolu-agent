@@ -125,6 +125,10 @@ export interface RunOverrides {
   readonly credentialStore?: CredentialStore;
   /** `--api-key-stdin` 读到的内容。 */
   readonly stdin?: string;
+  /** 接住 Ctrl-C 处理函数的登记；测试拿到后直接调用它来模拟按下 Ctrl-C。 */
+  readonly onInterrupt?: (handler: () => void) => void;
+  /** 时钟；缺省永远返回 0。 */
+  readonly now?: () => number;
 }
 
 export interface CliHarness {
@@ -221,9 +225,11 @@ export function createCliHarness(
       fetch: globalThis.fetch,
       prompt: overrides.prompt ?? neverPrompt,
       credentialStore: overrides.credentialStore ?? createMemoryCredentialStore(),
-      now: () => 0,
-      onInterrupt: () => undefined,
+      now: overrides.now ?? (() => 0),
+      onInterrupt: overrides.onInterrupt ?? (() => undefined),
       readStdin: () => Promise.resolve(overrides.stdin ?? ''),
+      // 重试不等真的时间过去，测试里每次重试立即发生。
+      sleep: () => Promise.resolve(),
     };
     return runCommand(argv, dependencies);
   };

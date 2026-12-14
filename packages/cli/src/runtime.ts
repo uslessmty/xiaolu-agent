@@ -44,6 +44,8 @@ export interface CliDependencies {
   readonly onInterrupt: (handler: () => void) => void;
   /** 把标准输入一次读完；`auth login --api-key-stdin` 用。 */
   readonly readStdin: () => Promise<string>;
+  /** 重试间隔的等待；缺省真实等待，测试注入立即返回的实现。 */
+  readonly sleep?: (ms: number, signal?: AbortSignal) => Promise<void>;
 }
 
 /** 一行用法摘要；完整帮助见 `--help`。 */

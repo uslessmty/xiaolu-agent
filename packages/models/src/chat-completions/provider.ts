@@ -34,6 +34,8 @@ export interface ChatCompletionsOptions {
   readonly timeouts?: Partial<StreamTimeouts>;
   /** 解析 { ref } 来源；缺省遇到 ref 即 InvalidRequestError。 */
   readonly mediaStore?: MediaStore;
+  /** 读 key 的环境变量表；缺省读进程环境。 */
+  readonly env?: Readonly<Record<string, string | undefined>>;
 }
 
 export type { StreamTimeouts };
@@ -115,7 +117,7 @@ function requestHeadersOf(options: ChatCompletionsOptions, compat: MergedCompat)
 /** 读 key：没配环境变量名或环境变量为空都是配置错误，不发请求。 */
 function readApiKey(options: ChatCompletionsOptions): string {
   const envName = options.apiKeyEnv;
-  const value = envName === undefined ? undefined : process.env[envName];
+  const value = envName === undefined ? undefined : (options.env ?? process.env)[envName];
   if (envName === undefined || value === undefined || value.trim().length === 0) {
     throw new ConfigError([
       {

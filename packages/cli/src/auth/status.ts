@@ -22,6 +22,12 @@ export function providerNeedsApiKey(provider: ProviderConfig): boolean {
   return usesKey && (provider.compat?.auth ?? DEFAULT_AUTH) !== 'none';
 }
 
+/** 发请求时要读的环境变量名；不需要 key 的厂商是 undefined。 */
+export function requiredApiKeyEnvOf(provider: ProviderConfig | undefined): string | undefined {
+  if (provider === undefined || !providerNeedsApiKey(provider)) return undefined;
+  return provider.apiKeyEnv;
+}
+
 export interface CredentialStatusContext {
   readonly env: Record<string, string | undefined>;
   readonly store: CredentialStore;

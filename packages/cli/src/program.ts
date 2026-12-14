@@ -4,12 +4,14 @@ import { registerAuthCommands } from './commands/auth.js';
 import { registerConfigCommands } from './commands/config.js';
 import { registerModelsCommands } from './commands/models.js';
 import { registerProviderCommands } from './commands/provider.js';
+import { registerRunCommands } from './commands/run.js';
 import type { CommandContext } from './commands/shared.js';
 import type { CliDependencies } from './runtime.js';
 import { USAGE } from './runtime.js';
 
-/** 帮助里的几个固定标题，换成中文。 */
 const LINE_FEED = String.fromCharCode(10);
+
+/** 帮助里的几个固定标题，换成中文。 */
 const HELP_TITLES: Readonly<Record<string, string>> = {
   'Usage:': '用法：',
   'Arguments:': '参数：',
@@ -53,9 +55,15 @@ export async function run(argv: readonly string[], dependencies: CliDependencies
     // 用法错误统一在下面写成中文，commander 自己的那行英文不输出。
     outputError: () => undefined,
   });
-  program.configureHelp({ styleTitle: title => HELP_TITLES[title] ?? title });
+  program.configureHelp({
+    styleTitle: title => HELP_TITLES[title] ?? title,
+    subcommandTerm: subcommandTermOf,
+  });
   program.helpOption('-h, --help', '显示帮助');
   program.helpCommand('help [command]', '显示某个命令的用法');
+  // 内置的 help 命令在命令列表里也用中文写法。
+  const helpCommand = program.commands.find(command => command.name() === 'help');
+  helpCommand?.usage('[命令]');
 
   const context: CommandContext = {
     dependencies,
@@ -63,6 +71,7 @@ export async function run(argv: readonly string[], dependencies: CliDependencies
       exitCode = code;
     },
   };
+  registerRunCommands(program, context);
   registerAuthCommands(program, context);
   registerProviderCommands(program, context);
   registerModelsCommands(program, context);
@@ -85,4 +94,13 @@ export async function run(argv: readonly string[], dependencies: CliDependencies
     return 1;
   }
   return exitCode;
+}
+
+/**
+ * 上一级帮助的命令列表里每个命令怎么写。commander 缺省写的是英文的 `[options]` 与 `<prompt>`，
+ * 这里改用各命令自己写的用法行；用法行不含命令名时补上。
+ */
+function subcommandTermOf(command: Command): string {
+  const usage = command.usage();
+  return usage.startsWith(command.name()) ? usage : `${command.name()} ${usage}`;
 }
