@@ -41,22 +41,30 @@ xiaolu-agent 是通用 agent harness SDK：TypeScript 写的"模型外圈"——
 - 注释中立：只说明代码此刻是什么、约束是什么；不写计划或路线图。
 - import 顺序由 `pnpm lint --fix` 自动整理，不手工排序。
 
-## 4. 验证
+## 4. 模型接入与命令行
+
+- **适配器不认厂商**：代码只读模型的能力位与 `compat`，不按厂商 id 分支；厂商差异写进内置注册表（模型能力位 + 厂商级 `compat`）。`compat.reasoningRequest` 是封闭枚举（`none` / `openai-effort` / `thinking-type` / `qwen-enable-thinking`），加一个值就要同时加它的策略实现与 fixture。
+- **fixture 是厂商事实的依据**：`packages/models/test/fixtures/<provider>--<model>--<场景>/` 三件套（`request.json` / `stream.sse` / `expected.json`），`expected.json` 的 `recorded.reviewed` 必须为 `true`（有人对照过原始流）才会被回放测试接受；录制器只在 `XIAOLU_AGENT_RECORD=1` 时运行，录出来的是 `false`。fixture 与测试里只放占位凭证，不放任何真实 key 与请求头。
+- **命令实现不碰 `process`**：输出、环境变量、凭证存储、时钟、Ctrl-C、标准输入、等待都经 `CliDependencies` 注入，`packages/cli/src/cli.ts` 是唯一的进程边界；退出码经 `CommandContext.exit(code)` 设置。除 `config check`（自己打印报告）外，遇到配置问题统一"逐条报到标准错误 + 退出 2"。
+- **cli 的运行时依赖是白名单**：commander、@clack/prompts、jsonc-parser、ajv（以及后续的 Ink）；新增之前先在本节登记。`core` 零运行时依赖，`models`、`tools` 只依赖 `core`。
+
+## 5. 验证
 
 - `pnpm check` 是唯一闸门：`build → typecheck → lint → format:check → test`。声称完成之前必须跑绿。
+- 只验单个包：`pnpm exec vitest run --project <包名>`（各包没有 `test` 脚本，`pnpm --filter <包> test` 会静默空跑并返回 0）。
 - 单独跑 `pnpm test` 之前先 `pnpm build`：类型与测试都跑在真实产物（`dist/`）上。
 - 环境：Node >= 24（`.nvmrc`），pnpm 版本由根 `package.json` 的 `packageManager` 锁定。
 
-## 5. 三平台注意
+## 6. 三平台注意
 
 - 脚本里不用 `rm -rf`、`cp`、`ENV=x cmd` 这类 POSIX 专属写法；清理交给工具（如 tsup 的 `clean`）。
 - 路径分隔、行尾、进程树击杀、凭证存储的改动都要同时顾及 Windows、macOS、Linux；输出路径统一正斜杠。
 - 子进程测试用 `process.execPath` 启动，不依赖 shebang 与可执行位。
 
-## 6. 文档
+## 7. 文档
 
 - 本地 `docs/ARCHITECTURE.md` 是项目的宪法（不入库）；与本文冲突时以它为准，并把修正回写本文。
 
-## 7. 提交约定
+## 8. 提交约定
 
 `type(scope): 摘要`——type 与 scope 用英文（`chore` `feat` `fix` `ci` `docs` `test` `refactor`），摘要可中文；例：`feat(core): 配置合并与分层规则`。每个任务一个 commit，commit 前 `pnpm check` 绿。
