@@ -383,10 +383,16 @@ describe('auth list', () => {
     writeDotenv(sandbox, `# 凭证${LINE_FEED}MOONSHOT_API_KEY=sk-from-dotenv${LINE_FEED}`);
   }
 
-  /** 真实的凭证存储：钥匙串是假的（里面放着 DeepSeek 的 key），.env 读临时 home 下的那份。 */
-  function storeOf(harness: { readonly sandbox: Sandbox }): CredentialStore {
+  /**
+   * 真实的凭证存储：钥匙串是假的（里面放着 DeepSeek 的 key），.env 读临时 home 下的那份。
+   * `.env` 缺省按所在平台的权限语义读；专门测权限的用例自己指定平台。
+   */
+  function storeOf(
+    harness: { readonly sandbox: Sandbox },
+    platform: NodeJS.Platform = DOTENV_PLATFORM,
+  ): CredentialStore {
     return createCredentialStore({
-      platform: DOTENV_PLATFORM,
+      platform,
       env: {},
       homeDir: harness.sandbox.home,
       keychain: fakeKeychain({ DEEPSEEK_API_KEY: 'sk-from-keychain' }),
@@ -443,8 +449,9 @@ describe('auth list', () => {
       writeDotenv(current, 'MOONSHOT_API_KEY=sk-from-dotenv' + LINE_FEED, 0o644);
     });
 
+    // 写死 POSIX 的权限语义：Windows 上 chmod 不起作用、文件一律是 666，同样会被判成过宽。
     const exitCode = await harness.run(['auth', 'list', '--json'], {
-      credentialStore: storeOf(harness),
+      credentialStore: storeOf(harness, 'darwin'),
     });
 
     expect(exitCode).toBe(0);
