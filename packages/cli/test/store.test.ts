@@ -21,6 +21,7 @@ import {
   createMemoryCredentialStore,
   InvalidSecretError,
 } from '../src/auth/store.js';
+import { DOTENV_PLATFORM } from './support/cli.js';
 
 const LINE_FEED = String.fromCharCode(10);
 const SINGLE_QUOTE = String.fromCharCode(39);
@@ -87,14 +88,14 @@ function newSandbox(): Sandbox {
   return { home, dotenvFile: join(home, '.xiaolu-agent', '.env'), warnings: [] };
 }
 
-/** 带钥匙串的存储（macOS 上的形状）。 */
+/** 挂了钥匙串的存储（macOS 上的形状）；`.env` 按所在平台的权限语义读写。 */
 function storeWithKeychain(
   sandbox: Sandbox,
   keychain: Keychain,
   env: Record<string, string | undefined> = {},
 ): CredentialStore {
   return createCredentialStore({
-    platform: 'darwin',
+    platform: DOTENV_PLATFORM,
     env,
     homeDir: sandbox.home,
     keychain,
@@ -102,10 +103,10 @@ function storeWithKeychain(
   });
 }
 
-/** 没有钥匙串的存储（其余平台的形状）。 */
+/** 没挂钥匙串的存储：只认 `.env`。 */
 function storeWithoutKeychain(sandbox: Sandbox): CredentialStore {
   return createCredentialStore({
-    platform: 'linux',
+    platform: DOTENV_PLATFORM,
     env: {},
     homeDir: sandbox.home,
     warn: message => sandbox.warnings.push(message),
@@ -295,7 +296,7 @@ describe('.env 的位置', () => {
     const sandbox = newSandbox();
     const redirected = join(sandbox.home, 'elsewhere');
     const store = createCredentialStore({
-      platform: 'linux',
+      platform: DOTENV_PLATFORM,
       env: { XIAOLU_AGENT_HOME: redirected },
       homeDir: sandbox.home,
     });

@@ -14,6 +14,13 @@ import { parseJsonc } from '../../src/index.js';
 import { createMemoryCredentialStore } from '../../src/index.js';
 import { run as runCommand } from '../../src/program.js';
 
+/**
+ * 测试里读写真实 `.env` 时交给凭证存储的平台。Windows 没有 POSIX 权限位：`chmod` 不起作用，文件一律报 666，
+ * 所以在 Windows 上按 `win32` 测（不查权限）；其余平台按有权限位的语义测。
+ * 专门测"权限过宽要拒绝"的用例不用它：那种用例写死 POSIX 平台，靠 Windows 上的 666 同样能复现，或者干脆跳过。
+ */
+export const DOTENV_PLATFORM: NodeJS.Platform = process.platform === 'win32' ? 'win32' : 'darwin';
+
 /** 一次交互选择被问到的内容，测试用它断言选项列表。 */
 export interface SelectCall {
   readonly title: string;

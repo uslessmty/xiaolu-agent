@@ -20,6 +20,7 @@ import {
   readDotenv,
   writeDotenv,
 } from '../src/auth/dotenv.js';
+import { DOTENV_PLATFORM } from './support/cli.js';
 
 const BYTE_ORDER_MARK = String.fromCharCode(0xfeff);
 const TAB = String.fromCharCode(9);
@@ -30,7 +31,7 @@ const DOUBLE_QUOTE = String.fromCharCode(34);
 const BACKSLASH = String.fromCharCode(92);
 
 const SAMPLE_FILE = '/users/me/.xiaolu-agent/.env';
-const FILE_OPTIONS = { platform: 'darwin' as const };
+const FILE_OPTIONS = { platform: DOTENV_PLATFORM };
 /** 权限位只有 POSIX 有；Windows 上跳过与权限有关的断言。 */
 const ON_POSIX = process.platform !== 'win32';
 

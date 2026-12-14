@@ -8,6 +8,7 @@ import { createCredentialStore, createMemoryCredentialStore } from '../src/index
 import type { PromptScript, Sandbox, SelectCall } from './support/cli.js';
 import {
   createCliHarness,
+  DOTENV_PLATFORM,
   fakeKeychain,
   outputLines,
   readUserConfig,
@@ -302,7 +303,7 @@ describe('auth logout', () => {
       if (process.platform !== 'win32') chmodSync(dotenvFile, 0o600);
     });
     const store = createCredentialStore({
-      platform: 'linux',
+      platform: DOTENV_PLATFORM,
       env: {},
       homeDir: harness.sandbox.home,
     });
@@ -385,7 +386,7 @@ describe('auth list', () => {
   /** 真实的凭证存储：钥匙串是假的（里面放着 DeepSeek 的 key），.env 读临时 home 下的那份。 */
   function storeOf(harness: { readonly sandbox: Sandbox }): CredentialStore {
     return createCredentialStore({
-      platform: 'darwin',
+      platform: DOTENV_PLATFORM,
       env: {},
       homeDir: harness.sandbox.home,
       keychain: fakeKeychain({ DEEPSEEK_API_KEY: 'sk-from-keychain' }),
