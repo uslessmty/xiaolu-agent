@@ -720,6 +720,18 @@ describe('run：取消', () => {
     },
   ];
 
+  /** 第一块正文要等一会儿才来：留出在回答开始之前按 Ctrl-C 的空档。 */
+  const SLOW_FIRST_STREAM: FakeScript = [
+    {
+      kind: 'stream',
+      chunks: [
+        { delta: { content: '太晚了' }, delayMs: SLOW_CHUNK_DELAY_MS },
+        { finish: 'stop' },
+        'done',
+      ],
+    },
+  ];
+
   /** 跑到第一段回答写出来后按下 Ctrl-C，返回这次命令的退出码。 */
   async function runUntilInterrupted(
     harness: CliHarness,
@@ -733,6 +745,24 @@ describe('run：取消', () => {
       },
     });
     await waitUntil(() => harness.outputText().includes('第一段') || harness.stderr.length > 0);
+    if (interrupt === undefined) throw new Error('命令没有登记 Ctrl-C 的处理函数');
+    interrupt();
+    return running;
+  }
+
+  /** 回答还没开始写就按下 Ctrl-C：命令一登记处理函数就按，返回这次命令的退出码。 */
+  async function interruptBeforeAnswer(
+    harness: CliHarness,
+    argv: readonly string[],
+  ): Promise<number> {
+    let interrupt: (() => void) | undefined;
+    const running = harness.run(argv, {
+      ...withKeys(),
+      onInterrupt: handler => {
+        interrupt = handler;
+      },
+    });
+    await waitUntil(() => interrupt !== undefined, 5000, '等命令登记 Ctrl-C 的处理函数');
     if (interrupt === undefined) throw new Error('命令没有登记 Ctrl-C 的处理函数');
     interrupt();
     return running;
@@ -757,20 +787,24 @@ describe('run：取消', () => {
       const { harness } = await startRunSandbox(SLOW_STREAM);
 
       // --json 不实时写回答，只能等到请求发出去再按。
-      let interrupt: (() => void) | undefined;
-      const running = harness.run(['run', '你好', '--json'], {
-        ...withKeys(),
-        onInterrupt: handler => {
-          interrupt = handler;
-        },
-      });
-      await waitUntil(() => interrupt !== undefined, 5000, '等命令登记 Ctrl-C 的处理函数');
-      if (interrupt === undefined) throw new Error('命令没有登记 Ctrl-C 的处理函数');
-      interrupt();
+      expect(await interruptBeforeAnswer(harness, ['run', '你好', '--json'])).toBe(130);
 
-      expect(await running).toBe(130);
       expect(harness.stdout).toEqual([]);
-      expect(harness.stderr).toEqual(['已取消\n']);
+      expect(harness.stderr).toEqual(['\n', '已取消\n']);
+    },
+    CANCEL_TEST_TIMEOUT_MS,
+  );
+
+  it(
+    '回答还没写出来就按 Ctrl-C：标准输出什么都没有，标准错误上先换行再写"已取消"',
+    async () => {
+      const { harness } = await startRunSandbox(SLOW_FIRST_STREAM);
+
+      expect(await interruptBeforeAnswer(harness, ['run', '你好'])).toBe(130);
+
+      expect(harness.stdout).toEqual([]);
+      // 终端在 Ctrl-C 后只回显一个 ^C、不换行，所以这里先补一个换行。
+      expect(harness.stderr).toEqual(['\n', '已取消\n']);
     },
     CANCEL_TEST_TIMEOUT_MS,
   );

@@ -438,6 +438,8 @@ function reportRunFailure(
 
   if (!options.json && answerSink.wroteAny()) output.writeStdout(LINE_FEED);
   if (isHarnessError(error) && error.kind === 'cancelled') {
+    // 按 Ctrl-C 时终端只回显一个 ^C、不换行。标准输出上还没有回答的话，先在标准错误上换一行，免得"已取消"接在 ^C 后面。
+    if (!answerSink.wroteAny()) output.writeStderr(LINE_FEED);
     writeErrorLine(output, '已取消');
     context.exit(EXIT_CANCELLED);
     return;
