@@ -4,7 +4,7 @@ import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', '**/coverage/**', '**/node_modules/**', 'spikes/**'] },
+  { ignores: ['**/dist/**', '**/coverage/**', '**/node_modules/**', 'spikes/**', '.ua/**'] },
   js.configs.recommended,
   ...tseslint.configs.strictTypeChecked,
   {

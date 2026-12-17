@@ -6,6 +6,8 @@ spikes/
 
 spec/
 
+.ua/
+
 .DS_Store
 Thumbs.db
 Desktop.ini
